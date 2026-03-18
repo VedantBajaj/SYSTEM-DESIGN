@@ -1,0 +1,8 @@
+graph LR;
+    A[Client] --> B[Distributed Lock Service];
+    B --> C[Lock Acquired];
+    D[Client Task] --> E[Task Completion];
+    F[Lock Release] --> G[Lock Available];
+    C --> D;
+    D --> F;
+    F --> G;

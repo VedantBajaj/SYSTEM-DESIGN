@@ -1,0 +1,7 @@
+graph LR
+    A[ETL] --> B[Data Warehouse]
+    C[ELT] --> D[Data Lake]
+    E[Source Systems] --> A
+    E --> C
+    F[Staging Area] --> A
+    F --> C

@@ -1,0 +1,29 @@
+Topic Name:
+Retries and Backoff
+
+Animation Type:
+frontpage
+
+Core Concept:
+Retries and Backoff is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- backoff control surface
+- retries processing path
+- affects outcome channel
+
+Animation Flow:
+1. Open with the topic title 'Retries and Backoff' and a single-screen visual metaphor tied to backoff.
+2. Animate backoff control surface feeding into retries processing path to establish the main idea quickly.
+3. Show one clear transformation that reflects: Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.
+4. End with a concise takeaway banner using keywords: backoff, retries, affects.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must show the defining mechanism of Retries and Backoff (not a generic backend flow).
+- Do NOT use interchangeable diagrams that could fit unrelated topics.

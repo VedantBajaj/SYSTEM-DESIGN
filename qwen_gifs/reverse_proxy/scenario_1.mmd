@@ -1,0 +1,17 @@
+graph LR
+    A[Staging Environment] --> B{Reverse Proxy}
+    C[Production Environment] --> D{Reverse Proxy}
+    E[Backend Server]
+    F[Database]
+
+    B -->|Requests| E
+    B -->|Requests| F
+
+    D -->|Requests| E
+    D -->|Requests| F
+
+    G[Load Testing Tool]
+    H[Dependency Service]
+
+    I[Staging Load Test] --> G
+    J[Production Outage] --> H

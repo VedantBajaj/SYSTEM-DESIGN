@@ -1,0 +1,9 @@
+graph LR
+    A[Batch Processing] --> B[Staging]
+    C[Stream Processing] --> D[Real-time]
+
+    B --> E[8x Production Load Failure]
+    D --> F[Peak Traffic Dependency Impact]
+
+    E --> G[Migrate to Stream Processing]
+    F --> H[Implement Fault Tolerance]

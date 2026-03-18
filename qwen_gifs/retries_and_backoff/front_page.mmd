@@ -1,0 +1,7 @@
+graph LR
+    A[Client] --> B[Service]
+    B --> C{Retry?}
+    C -- Yes --> D[Exponential Backoff]
+    C -- No --> E[Response]
+    D --> B
+    E --> F[User]

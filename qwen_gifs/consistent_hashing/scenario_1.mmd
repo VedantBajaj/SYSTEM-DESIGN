@@ -1,0 +1,6 @@
+graph LR
+    A[Staging Environment] --> B{Consistent Hashing Works}
+    C[Production Environment] --> D{Consistent Hashing Fails at 8x Load}
+    E[Load Balancer] --> F[Backend Servers]
+    G[New Server Added in Production] --> H{Rehashing Required}
+    I[Data Migration Needed] --> J[Service Outage During Migration]

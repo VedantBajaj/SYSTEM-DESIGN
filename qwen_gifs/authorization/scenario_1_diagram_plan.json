@@ -1,0 +1,100 @@
+{
+  "topic": "Authorization",
+  "animation_type": "scenario_1",
+  "title": "Authorization Design Fails at Scale",
+  "subtitle": "Understanding the Impact of Load on Authorization Mechanisms",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "Client",
+      "type": "client",
+      "x": 0.12,
+      "y": 0.45
+    },
+    {
+      "id": "n2",
+      "label": "API Gateway",
+      "type": "gateway",
+      "x": 0.32,
+      "y": 0.45
+    },
+    {
+      "id": "n3",
+      "label": "Auth Service",
+      "type": "auth",
+      "x": 0.52,
+      "y": 0.45
+    },
+    {
+      "id": "n4",
+      "label": "Database",
+      "type": "database",
+      "x": 0.72,
+      "y": 0.45
+    }
+  ],
+  "edges": [
+    {
+      "from": "n1",
+      "to": "n2",
+      "label": "request"
+    },
+    {
+      "from": "n2",
+      "to": "n3",
+      "label": "validate token"
+    },
+    {
+      "from": "n3",
+      "to": "n4",
+      "label": "check user permissions"
+    }
+  ],
+  "frames": [
+    {
+      "caption": "Client sends a request to the API Gateway.",
+      "active_nodes": [
+        "n1"
+      ],
+      "active_edges": []
+    },
+    {
+      "caption": "API Gateway receives the request and forwards it to the Auth Service for token validation.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n3"
+      ]
+    },
+    {
+      "caption": "Auth Service checks the user's permissions in the database.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n3",
+        "n4"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n3",
+        "n3->n4"
+      ]
+    },
+    {
+      "caption": "At 8x production load, the database becomes a bottleneck, causing delays and failures.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n3"
+      ]
+    }
+  ]
+}

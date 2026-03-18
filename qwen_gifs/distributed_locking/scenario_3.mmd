@@ -1,0 +1,6 @@
+graph LR
+    A[Application] --> B{Distributed Lock}
+    B -- Success --> C[Resource Access]
+    B -- Failure --> D[Failover Mechanism]
+    D --> E[New Lock Acquired]
+    E --> C

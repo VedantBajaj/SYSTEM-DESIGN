@@ -1,0 +1,6 @@
+graph LR
+    A[Rate Limiter] --> B[API Gateway]
+    C[Database] --> D[Redis Cache]
+    E[Service A] --> F[Service B]
+    G[Service B] --> H[External Dependency]
+    I[Monitor & Alert] --> J[Logging]

@@ -1,0 +1,29 @@
+Topic Name:
+Event-Driven Architecture
+
+Animation Type:
+frontpage
+
+Core Concept:
+Event-Driven Architecture is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- architecture control surface
+- event-driven processing path
+- affects outcome channel
+
+Animation Flow:
+1. Open with the topic title 'Event-Driven Architecture' and a single-screen visual metaphor tied to architecture.
+2. Animate architecture control surface feeding into event-driven processing path to establish the main idea quickly.
+3. Show one clear transformation that reflects: Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.
+4. End with a concise takeaway banner using keywords: architecture, event-driven, affects.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must show the defining mechanism of Event-Driven Architecture (not a generic backend flow).
+- Do NOT use interchangeable diagrams that could fit unrelated topics.

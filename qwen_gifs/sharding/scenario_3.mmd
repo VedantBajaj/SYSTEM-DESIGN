@@ -1,0 +1,6 @@
+graph LR
+    A[Sharding System] --> B{Dependency Check}
+    B -- Success --> C[Normal Operation]
+    B -- Failure --> D[Fallback Mechanism]
+    D --> E[Failover to Secondary Node]
+    E --> F[Resume Normal Operation]

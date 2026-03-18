@@ -1,0 +1,29 @@
+Topic Name:
+Authorization
+
+Animation Type:
+frontpage
+
+Core Concept:
+Authorization is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- user credentials or token
+- identity provider
+- protected service endpoint
+
+Animation Flow:
+1. Open with the topic title 'Authorization' and a single-screen visual metaphor tied to authorization.
+2. Animate user credentials or token feeding into identity provider to establish the main idea quickly.
+3. Show one clear transformation that reflects: Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.
+4. End with a concise takeaway banner using keywords: authorization, affects, because.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must show the defining mechanism of Authorization (not a generic backend flow).
+- Do NOT use interchangeable diagrams that could fit unrelated topics.

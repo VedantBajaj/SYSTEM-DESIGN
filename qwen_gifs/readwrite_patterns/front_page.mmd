@@ -1,0 +1,5 @@
+graph LR;
+    A[Database] --> B[Read Cache];
+    B --> C[Application Layer];
+    C --> D[Write Queue];
+    D --> E[Database];

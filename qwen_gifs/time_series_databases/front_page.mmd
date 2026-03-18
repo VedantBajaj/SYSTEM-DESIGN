@@ -1,0 +1,10 @@
+graph LR
+    A[Time-Series Database] --> B[Data Ingestion]
+    A --> C[Data Storage]
+    A --> D[Query Processing]
+    B --> E[InfluxDB]
+    B --> F[Kafka]
+    C --> G[TimescaleDB]
+    C --> H[Amazon Timestream]
+    D --> I[Prometheus]
+    D --> J[Grafana]

@@ -1,0 +1,7 @@
+graph LR
+    A[Time-Series Database] --> B[Application]
+    C[Backup Time-Series Database] --> B
+    D[Failover Mechanism]
+    B -->|Failure| E[Recovery Process]
+    E --> F[Switch to Backup DB]
+    F --> G[Resume Normal Operations]

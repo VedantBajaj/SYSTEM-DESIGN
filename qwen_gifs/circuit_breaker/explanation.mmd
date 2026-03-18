@@ -1,0 +1,11 @@
+graph LR
+    A[Request] --> B[Circuit Breaker]
+    B --> C{Open/Closed}
+    C -- Open --> D[Reject Request]
+    C -- Closed --> E[Allow Request]
+    E --> F[Monitor Response]
+    F -- Success --> G[Reset Circuit Breaker]
+    F -- Failure --> H[Increment Failures]
+    H --> I{Failures Threshold?}
+    I -- Yes --> J[Open Circuit Breaker]
+    I -- No --> G

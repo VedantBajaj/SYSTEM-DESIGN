@@ -1,0 +1,7 @@
+graph LR
+    CDN[CDN] --> Cache[Caching Layer]
+    Cache --> Origin[Origin Server]
+    User[User] --> CDN
+    CDN --> Edge[Edge Servers]
+    Edge --> User
+    Origin --> CDN

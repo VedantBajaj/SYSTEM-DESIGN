@@ -1,0 +1,29 @@
+Topic Name:
+Chat System Design
+
+Animation Type:
+explanation
+
+Core Concept:
+Chat System Design is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- chat control surface
+- affects processing path
+- because outcome channel
+
+Animation Flow:
+1. Start from input conditions and label all components for Chat System Design.
+2. Animate step-by-step interactions among chat control surface, affects processing path, and because outcome channel.
+3. Highlight the core mechanism explicitly: Chat System Design is important because it directly affects system behavior under scale, failure, and real traffic variability.
+4. Conclude with expected output and why it helps in practice (Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.).
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must teach Chat System Design using exact mechanism terms: chat, affects, because, behavior.
+- Do NOT collapse this into a generic pipeline that could fit another topic.

@@ -1,0 +1,8 @@
+graph LR;
+    A[User Request] --> B[Frontend];
+    B --> C[Application Server];
+    C --> D[Database];
+    D --> E[Bottleneck: Slow Disk I/O];
+    E --> F[Application Server];
+    F --> G[Frontend];
+    G --> H[User Response];

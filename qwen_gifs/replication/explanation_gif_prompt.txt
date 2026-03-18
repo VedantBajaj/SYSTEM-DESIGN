@@ -1,0 +1,29 @@
+Topic Name:
+Replication
+
+Animation Type:
+explanation
+
+Core Concept:
+Replication is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- primary database
+- replica nodes
+- replication log stream
+
+Animation Flow:
+1. Start from input conditions and label all components for Replication.
+2. Animate step-by-step interactions among primary database, replica nodes, and replication log stream.
+3. Highlight the core mechanism explicitly: Replication is important because it directly affects system behavior under scale, failure, and real traffic variability.
+4. Conclude with expected output and why it helps in practice (Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.).
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must teach Replication using exact mechanism terms: replication, affects, because, behavior.
+- Do NOT collapse this into a generic pipeline that could fit another topic.

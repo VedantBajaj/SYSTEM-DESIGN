@@ -1,0 +1,14 @@
+graph LR;
+    A[API Gateway] --> B[Service 1];
+    A --> C[Service 2];
+    D[Dependency] --> B;
+    E[Failover Gateway] --> F[Backup Service 1];
+    G[Failover Gateway] --> H[Backup Service 2];
+    A -- Failure --> D;
+    D -- Outage --> A;
+    A --> I[Monitor];
+    I --> J[Alert];
+    J --> K[Notify Team];
+    K --> L[Manual Intervention];
+    L --> F;
+    L --> H;

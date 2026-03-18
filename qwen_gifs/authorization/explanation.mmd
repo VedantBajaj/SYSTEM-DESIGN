@@ -1,0 +1,7 @@
+graph LR
+    A[User] --> B[Authorization Service]
+    B --> C[Database]
+    D[Resource] --> C
+    E[Request] --> B
+    F[Response] --> B
+    G[Access Granted/Denied] --> F

@@ -1,0 +1,8 @@
+graph LR
+    A[User Request] --> B[Read/Write Patterns]
+    B --> C{Dependency Available?}
+    C -- Yes --> D[Process Request]
+    C -- No --> E[Fallback Mechanism]
+    E --> F[Recovery]
+    F --> G[Resume Processing]
+    G --> H[Successful Response]

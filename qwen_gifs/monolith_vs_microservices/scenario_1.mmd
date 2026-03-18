@@ -1,0 +1,5 @@
+graph LR;
+    Monolith -->|Staging Works| Succeeded;
+    Monolith -->|8x Production Load| Failed;
+    Microservices -->|Staging Works| Succeeded;
+    Microservices -->|8x Production Load| Succeeded;

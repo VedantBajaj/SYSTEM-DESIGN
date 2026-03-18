@@ -1,0 +1,9 @@
+graph LR
+    A[Replication] --> B[Primary]
+    A --> C[Secondary]
+    B --> D[Reads]
+    C --> D
+    B --> E[Writes]
+    C --> F[Failover]
+    D --> G[Load Balancing]
+    F --> H[Maintenance]

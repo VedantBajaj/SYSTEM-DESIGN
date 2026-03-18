@@ -1,0 +1,29 @@
+Topic Name:
+File Storage Systems
+
+Animation Type:
+frontpage
+
+Core Concept:
+File Storage Systems is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- file control surface
+- storage processing path
+- systems outcome channel
+
+Animation Flow:
+1. Open with the topic title 'File Storage Systems' and a single-screen visual metaphor tied to file.
+2. Animate file control surface feeding into storage processing path to establish the main idea quickly.
+3. Show one clear transformation that reflects: Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.
+4. End with a concise takeaway banner using keywords: file, storage, systems.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must show the defining mechanism of File Storage Systems (not a generic backend flow).
+- Do NOT use interchangeable diagrams that could fit unrelated topics.

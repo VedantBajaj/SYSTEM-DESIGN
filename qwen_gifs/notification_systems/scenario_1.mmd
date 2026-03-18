@@ -1,0 +1,4 @@
+flowchart LR
+    A[Notification Service] --> B[Database]
+    C[Staging Environment] -->|Success at 8x Load| D[Production Environment]
+    E[Dependency Outage] --> F[Notification Service Failure]

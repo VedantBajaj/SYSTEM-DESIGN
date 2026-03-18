@@ -1,0 +1,6 @@
+graph LR;
+    A[Circuit Breaker] --> B[Service A];
+    A --> C[Service B];
+    D[User] --> A;
+    E[Dependency] --> A;
+    F[Load Balancer] --> A;

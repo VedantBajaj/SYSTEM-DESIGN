@@ -1,0 +1,10 @@
+{
+  "id": "time-series-databases",
+  "title": "Time-Series Databases",
+  "context": "Time-Series Databases is important because it directly affects system behavior under scale, failure, and real traffic variability.",
+  "scenario_questions": [
+    "Scenario 1: Time-Series Databases design works in staging but fails at 8x production load.",
+    "Scenario 2: A dependency outage impacts Time-Series Databases flow during peak traffic.",
+    "Scenario 3: Interviewer asks for a migration plan around Time-Series Databases."
+  ]
+}

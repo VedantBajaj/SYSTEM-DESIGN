@@ -1,0 +1,6 @@
+graph LR
+    A[Client] --> B[Hash Ring]
+    B --> C{Data Node}
+    C --> D[Store Data]
+    E[Add Server] --> F[Update Hash Ring]
+    G[Remove Server] --> H[Update Hash Ring]

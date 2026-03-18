@@ -1,0 +1,29 @@
+Topic Name:
+Backpressure
+
+Animation Type:
+frontpage
+
+Core Concept:
+Backpressure is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- backpressure control surface
+- affects processing path
+- because outcome channel
+
+Animation Flow:
+1. Open with the topic title 'Backpressure' and a single-screen visual metaphor tied to backpressure.
+2. Animate backpressure control surface feeding into affects processing path to establish the main idea quickly.
+3. Show one clear transformation that reflects: Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.
+4. End with a concise takeaway banner using keywords: backpressure, affects, because.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must show the defining mechanism of Backpressure (not a generic backend flow).
+- Do NOT use interchangeable diagrams that could fit unrelated topics.

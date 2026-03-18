@@ -1,0 +1,112 @@
+{
+  "topic": "Database Indexing",
+  "animation_type": "scenario_3",
+  "title": "Migration Plan for Database Indexing",
+  "subtitle": "A step-by-step guide to ensure smooth migration and minimal downtime.",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "Client",
+      "type": "client",
+      "x": 0.12,
+      "y": 0.45
+    },
+    {
+      "id": "n2",
+      "label": "API Gateway",
+      "type": "gateway",
+      "x": 0.32,
+      "y": 0.45
+    },
+    {
+      "id": "n3",
+      "label": "Old Database",
+      "type": "database",
+      "x": 0.52,
+      "y": 0.65
+    },
+    {
+      "id": "n4",
+      "label": "New Database",
+      "type": "database",
+      "x": 0.72,
+      "y": 0.65
+    },
+    {
+      "id": "n5",
+      "label": "Migration Tool",
+      "type": "service",
+      "x": 0.42,
+      "y": 0.85
+    }
+  ],
+  "edges": [
+    {
+      "from": "n1",
+      "to": "n2",
+      "label": "request"
+    },
+    {
+      "from": "n2",
+      "to": "n3",
+      "label": "read data"
+    },
+    {
+      "from": "n5",
+      "to": "n4",
+      "label": "write data"
+    }
+  ],
+  "frames": [
+    {
+      "caption": "Initial Setup: Clients make requests through the API Gateway.",
+      "active_nodes": [
+        "n1",
+        "n2"
+      ],
+      "active_edges": [
+        "n1->n2"
+      ]
+    },
+    {
+      "caption": "Data Migration Begins: The Migration Tool starts copying data from the Old Database to the New Database.",
+      "active_nodes": [
+        "n3",
+        "n4",
+        "n5"
+      ],
+      "active_edges": [
+        "n3->n5",
+        "n5->n4"
+      ]
+    },
+    {
+      "caption": "Migration Progress: Data is being transferred in batches for safety and efficiency.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "n5"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n3",
+        "n3->n5",
+        "n5->n4"
+      ]
+    },
+    {
+      "caption": "Migration Completion: The Migration Tool confirms that all data has been successfully transferred.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n4"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n4"
+      ]
+    }
+  ]
+}

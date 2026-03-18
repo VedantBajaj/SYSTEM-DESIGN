@@ -1,0 +1,11 @@
+graph LR
+    A[Schema Migration] --> B[Define Changes]
+    B --> C[Run in Staging]
+    C --> D{Success?}
+    D -- Yes --> E[Deploy to Production]
+    D -- No --> F[Fix Issues]
+    F --> C
+    E --> G[Monitor Performance]
+    G --> H{Issues?}
+    H -- Yes --> I[Rollback]
+    H -- No --> J[Continue Monitoring]

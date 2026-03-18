@@ -1,0 +1,8 @@
+graph LR
+    A[Staging] --> B{Retries and Backoff}
+    B -- Works --> C[Success]
+    D[Production] --> E{Retries and Backoff}
+    E -- Fails --> G[Failure]
+    H[Load Balancer] --> I[Service A]
+    J[Service B] --> K[Service C]
+    L[Database] --> M[Data Integrity]

@@ -1,0 +1,11 @@
+graph LR
+    A[Multi-Tenancy System] --> B[User 1]
+    A --> C[User 2]
+    A --> D[User 3]
+    B --> E[Database 1]
+    C --> E
+    D --> E
+    E --> F[Backup Database]
+    G[Dependency Service] --> H[Multi-Tenancy System]
+    I[Failure] --> J[Failover to Backup Database]
+    K[Recovery] --> L[Switch back to Primary Database]

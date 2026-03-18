@@ -1,0 +1,8 @@
+graph LR
+    A[Chat System] --> B[User Request]
+    B --> C{Dependency Available?}
+    C -- Yes --> D[Process Request]
+    C -- No --> E[Fallback Mechanism]
+    D --> F[Response to User]
+    E --> F
+    F --> G[User Feedback]

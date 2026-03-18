@@ -1,0 +1,7 @@
+graph LR
+    A[Chat Server] --> B[Database]
+    C[Frontend] --> D[API Gateway]
+    D --> E[Chat Server]
+    F[Message Queue] --> E
+    G[Load Balancer] --> D
+    H[Caching Layer] --> C

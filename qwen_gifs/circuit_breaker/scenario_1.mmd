@@ -1,0 +1,4 @@
+graph LR
+    A[Staging Environment] --> B[Circuit Breaker]
+    C[Production Load x8] --> D[Circuit Breaker]
+    E[Failure in Circuit Breaker] --> F[System Degradation]

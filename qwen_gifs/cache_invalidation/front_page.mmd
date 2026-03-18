@@ -1,0 +1,8 @@
+graph LR
+    A[Cache] --> B[Data Source]
+    C[Invalidation Trigger] --> D[Invalidate Cache]
+    E[Client Request] --> F[Check Cache]
+    F -->|Hit| G[Return Data]
+    F -->|Miss| H[Fetch Data from Source]
+    H --> I[Update Cache]
+    I --> G

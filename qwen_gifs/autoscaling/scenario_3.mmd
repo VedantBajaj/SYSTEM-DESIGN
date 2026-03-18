@@ -1,0 +1,12 @@
+graph LR
+    A[Autoscaling Service] --> B[Application]
+    C[Dependency Service] --> B
+
+    D[Failure] --> E[Autoscaling Service Down]
+    F[B Application Unavailable]
+
+    G[Fallback Mechanism] --> H[Secondary Dependency Service]
+    I[Secondary Dependency Service Available]
+
+    J[Recovery] --> K[Autoscaling Service Restored]
+    L[B Application Back Online]

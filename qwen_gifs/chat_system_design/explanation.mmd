@@ -1,0 +1,9 @@
+graph LR
+    A[User] --> B[Chat Server]
+    B --> C[Database]
+    A --> D[Frontend]
+    D --> E[Load Balancer]
+    E --> F[Chat Server]
+    F --> G[Messaging Queue]
+    G --> H[Worker Nodes]
+    H --> I[Database]

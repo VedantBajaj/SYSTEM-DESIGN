@@ -1,0 +1,9 @@
+graph LR
+    A[User Request] --> B[Caching Layer]
+    B --> C[System Backend]
+    C --> D[Response from System]
+    D --> E[Caching Layer]
+    E --> F[User Response]
+    G[Cache Miss] --> H[Fetch Data from Backend]
+    H --> I[Store Data in Cache]
+    I --> F

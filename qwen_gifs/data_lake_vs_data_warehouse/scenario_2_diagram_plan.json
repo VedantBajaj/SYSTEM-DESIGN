@@ -1,0 +1,119 @@
+{
+  "topic": "Data Lake vs Data Warehouse",
+  "animation_type": "scenario_2",
+  "title": "Dependency Outage Impact on Data Lake vs Data Warehouse",
+  "subtitle": "Understanding how a dependency outage affects system behavior under peak traffic.",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "Client",
+      "type": "client",
+      "x": 0.12,
+      "y": 0.45
+    },
+    {
+      "id": "n2",
+      "label": "API Gateway",
+      "type": "gateway",
+      "x": 0.32,
+      "y": 0.45
+    },
+    {
+      "id": "n3",
+      "label": "Data Lake",
+      "type": "database",
+      "x": 0.52,
+      "y": 0.65
+    },
+    {
+      "id": "n4",
+      "label": "Data Warehouse",
+      "type": "database",
+      "x": 0.72,
+      "y": 0.65
+    },
+    {
+      "id": "n5",
+      "label": "Dependency Service",
+      "type": "service",
+      "x": 0.42,
+      "y": 0.85
+    }
+  ],
+  "edges": [
+    {
+      "from": "n1",
+      "to": "n2",
+      "label": "request"
+    },
+    {
+      "from": "n2",
+      "to": "n3",
+      "label": "query"
+    },
+    {
+      "from": "n2",
+      "to": "n4",
+      "label": "query"
+    },
+    {
+      "from": "n2",
+      "to": "n5",
+      "label": "dependency call"
+    }
+  ],
+  "frames": [
+    {
+      "caption": "Client sends a request to the API Gateway.",
+      "active_nodes": [
+        "n1"
+      ],
+      "active_edges": []
+    },
+    {
+      "caption": "API Gateway receives the request and forwards it to both Data Lake and Data Warehouse.",
+      "active_nodes": [
+        "n1",
+        "n2"
+      ],
+      "active_edges": [
+        "n1->n2"
+      ]
+    },
+    {
+      "caption": "API Gateway also makes a dependency call to another service.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n5"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n5"
+      ]
+    },
+    {
+      "caption": "Dependency Service is down, causing the API Gateway's request to fail.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n5"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n5"
+      ],
+      "highlight": "n5"
+    },
+    {
+      "caption": "API Gateway fails to receive a response from the Dependency Service, causing the request to fail.",
+      "active_nodes": [
+        "n1",
+        "n2"
+      ],
+      "active_edges": [
+        "n1->n2"
+      ]
+    }
+  ]
+}

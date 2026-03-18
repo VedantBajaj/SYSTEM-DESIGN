@@ -1,0 +1,9 @@
+Topic: Batch vs Stream Processing
+
+Context:
+Batch vs Stream Processing is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Scenario Questions:
+1. Scenario 1: Batch vs Stream Processing design works in staging but fails at 8x production load.
+2. Scenario 2: A dependency outage impacts Batch vs Stream Processing flow during peak traffic.
+3. Scenario 3: Interviewer asks for a migration plan around Batch vs Stream Processing.

@@ -1,0 +1,8 @@
+graph LR
+    A[User Request] --> B[Web Server]
+    B --> C[File Storage System]
+    C --> D[Database]
+    D --> E[Bottleneck: Slow Query Execution]
+    E --> F[Optimized Indexing]
+    F --> C
+    C --> G[Response to User]

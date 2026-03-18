@@ -1,0 +1,6 @@
+graph LR;
+    HTTP[HTTP] -->|Scales poorly under load| Failure
+    gRPC[gRPC] -->|Handles high load efficiently| Success
+    System[System] -->|Uses HTTP| Frontend
+    System -->|Uses gRPC| Backend
+    Dependency[Dependency] -->|Outages impact| Both

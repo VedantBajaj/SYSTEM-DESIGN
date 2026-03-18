@@ -1,0 +1,6 @@
+graph LR
+    A[Load Balancer] --> B[Application Servers]
+    B --> C[Database]
+    D[Monitoring System] --> B
+    E[Failover Mechanism] --> B
+    F[Caching Layer] --> B

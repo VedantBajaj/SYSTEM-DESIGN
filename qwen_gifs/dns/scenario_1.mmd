@@ -1,0 +1,14 @@
+graph LR
+    A[Staging DNS] --> B[Load Balancer]
+    B --> C[Backend Servers]
+    D[Production DNS] --> E[Load Balancer]
+    E --> F[Backend Servers]
+
+    G[Dependency Service] --> H[Backend Servers]
+    I[User Traffic] --> J[DNS Resolver]
+    J --> K[Staging DNS]
+    J --> L[Production DNS]
+
+    M[Outage in Dependency Service] --> N[No Response from G]
+    O[Increased User Traffic] --> P[High Load on Production DNS]
+    Q[High Load on Production DNS] --> R[Backend Servers Overloaded]

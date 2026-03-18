@@ -1,0 +1,6 @@
+graph LR
+    A[Service] --> B[Primary Instance]
+    B --> C[Secondary Instance (Failover)]
+    D[Dependency] --> B
+    E[Failure] --> D
+    F[Recovery] --> C

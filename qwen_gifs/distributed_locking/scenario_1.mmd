@@ -1,0 +1,13 @@
+graph LR
+    A[Staging Environment] --> B[Distributed Locking Service]
+    C[Production Environment] --> D[Distributed Locking Service]
+
+    B --> E{Lock Acquired?}
+    E -- Yes --> F[Process Task]
+    E -- No --> G[Retry]
+
+    D --> H{Lock Acquired?}
+    H -- Yes --> I[Process Task]
+    H -- No --> J[Handle Failure]
+
+    K[Dependency Service] --> L[Distributed Locking Service]

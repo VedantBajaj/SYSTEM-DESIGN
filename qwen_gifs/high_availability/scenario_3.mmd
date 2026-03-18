@@ -1,0 +1,11 @@
+graph LR
+    A[User Request] --> B[Frontend Server]
+    B --> C[Backend Service]
+    C --> D[Database]
+
+    C -- Failure -> E[Failover Backend Service]
+    E --> F[Database]
+
+    F --> G[Recovery Process]
+    G --> H[Resume Normal Operation]
+    H --> I[User Notification]

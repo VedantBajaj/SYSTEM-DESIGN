@@ -1,0 +1,15 @@
+graph LR
+    A[Publisher] -->|Message| B[Pub/Sub Service]
+    C[Subscriber 1] -->|Message| B
+    D[Subscriber 2] -->|Message| B
+
+    subgraph Failure Path
+        E[Dependency Outage]
+        F[Publisher] -->|Message| G[Failover Pub/Sub Service]
+        H[Subscriber 1] -->|Message| G
+        I[Subscriber 2] -->|Message| G
+    end
+
+    subgraph Recovery Mechanism
+        J[Failover Pub/Sub Service] --> K[Recover to Primary Service]
+    end

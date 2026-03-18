@@ -1,0 +1,14 @@
+graph LR
+    A[Staging Environment] --> B{Authorization Design}
+    C[Production Environment] --> D{Authorization Design}
+
+    B --> E[Works]
+    D --> F[Fails at 8x Load]
+
+    subgraph Solution
+        G[Load Balancing]
+        H[Horizontal Scaling]
+    end
+
+    E --> G
+    F --> H

@@ -1,0 +1,9 @@
+graph LR;
+    A[Client] --> B[Leader];
+    B --> C[Follower1];
+    B --> D[Follower2];
+    B --> E[Follower3];
+    C --> B;
+    D --> B;
+    E --> B;
+    F[Consensus Algorithm (Raft/Paxos)] --> B;

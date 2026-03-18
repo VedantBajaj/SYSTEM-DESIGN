@@ -1,0 +1,9 @@
+graph LR
+    A[Production System] --> B[Disaster Recovery System]
+    C[Dependency Service] --> B
+    
+    B -- Normal Operation --> D[User Request]
+    
+    E[Dependency Outage] --> B
+    B -- Failover --> F[Fallback System]
+    F --> D

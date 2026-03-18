@@ -1,0 +1,9 @@
+graph LR
+    A[Client] --> B{Long Polling Request}
+    B --> C[Server]
+    C --> D{Dependency Check}
+    D -- Dependency Available --> E[Process Data]
+    E --> F[Send Response to Client]
+    D -- Dependency Unavailable --> G[Bottleneck]
+    G --> H[Retry Mechanism]
+    H --> I[Exponential Backoff]

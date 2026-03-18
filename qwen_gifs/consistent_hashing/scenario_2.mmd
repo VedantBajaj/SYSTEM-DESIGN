@@ -1,0 +1,17 @@
+graph LR
+    A[User Request] --> B[Frontend Server]
+    B --> C[Nginx Load Balancer]
+    C --> D[Consistent Hashing Cluster]
+    D --> E[Backend Service 1]
+    D --> F[Backend Service 2]
+    D --> G[Backend Service 3]
+    D --> H[Backend Service 4]
+    F --> I[Database]
+
+    classDef backend fill:#f96,stroke:#333,stroke-width:4px
+    class E, F, G, H backend
+
+    style B fill:#ccf,stroke:#333,stroke-width:2px
+    style C fill:#ccf,stroke:#333,stroke-width:2px
+    style D fill:#ccf,stroke:#333,stroke-width:2px
+    style I fill:#ccf,stroke:#333,stroke-width:2px

@@ -1,0 +1,9 @@
+graph LR
+    A[Staging Database] --> B{Indexing Design}
+    C[Production Database] --> D{Indexing Performance}
+
+    B -- Works well --> E[High Load]
+    D -- Fails at 8x --> G[Outage]
+
+    F --> H[Investigate]
+    G --> I[Optimize Indexes]

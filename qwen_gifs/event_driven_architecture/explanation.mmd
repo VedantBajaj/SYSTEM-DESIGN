@@ -1,0 +1,6 @@
+graph LR;
+    A[Event] --> B[Message Queue];
+    B --> C[Consumer 1];
+    B --> D[Consumer 2];
+    C --> E[System Response];
+    D --> F[System Response];

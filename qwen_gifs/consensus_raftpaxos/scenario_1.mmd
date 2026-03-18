@@ -1,0 +1,8 @@
+graph LR
+    A[Staging Environment] --> B{Load Test}
+    B -- Pass --> C[Consensus (Raft/Paxos) Works]
+    B -- Fail --> D[8x Production Load]
+    D --> E[Identify Bottleneck]
+    E --> F[Optimize Consensus Algorithm]
+    F --> G[Re-run Load Test]
+    G -- Pass --> H[Consensus Works in Production]

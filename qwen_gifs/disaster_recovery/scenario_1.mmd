@@ -1,0 +1,10 @@
+graph LR
+    A[Production System] --> B[Disaster Recovery System]
+    C[Staging Environment] --> D[Disaster Recovery Design]
+
+    D --> E{Load Test}
+    E -- Pass --> F[Disaster Recovery Works in Staging]
+    E -- Fail --> G[Disaster Recovery Fails at 8x Production Load]
+
+    A --> H[Peak Traffic]
+    B --> I[Dependency Outage]

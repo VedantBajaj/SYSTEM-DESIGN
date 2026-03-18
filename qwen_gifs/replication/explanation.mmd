@@ -1,0 +1,9 @@
+graph LR
+    A[Replication] --> B[Data Synchronization]
+    B --> C[Primary Node]
+    B --> D[Secondary Nodes]
+    C --> E[Write Operations]
+    D --> F[Read Operations]
+    E --> G[Replication to Secondary Nodes]
+    F --> H[Local Cache]
+    G --> I[Confirmation from Secondary Nodes]

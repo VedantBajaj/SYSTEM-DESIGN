@@ -1,0 +1,4 @@
+graph LR
+    DNS[DNS Server] -->|Resolves| Clients[Client Systems]
+    Caches[Caching Servers] -->|Cache Hits| DNS
+    Authoritative[Authoritative Servers] -->|Zone Files| DNS

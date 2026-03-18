@@ -1,0 +1,7 @@
+graph LR
+    A[User Request] --> B[Cache Lookup]
+    B -->|Hit| C[Return Cache Data]
+    B -->|Miss| D[Database Query]
+    D --> E[Store Data in Cache]
+    C --> F[End User Response]
+    E --> F

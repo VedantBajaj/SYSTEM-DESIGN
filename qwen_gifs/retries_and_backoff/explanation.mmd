@@ -1,0 +1,6 @@
+graph LR
+    A[Request] --> B{Retry?}
+    B -- Yes --> C[Exponential Backoff]
+    C --> D[Retry Request]
+    B -- No --> E[Fail]
+    E --> F[Log Failure]

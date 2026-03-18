@@ -1,0 +1,7 @@
+graph LR
+    A[Streaming System] --> B[Data In]
+    B --> C[Processing]
+    C --> D[Data Out]
+    E[Load Balancer] --> A
+    F[Dependency Service] --> A
+    G[Monitoring & Alerts] --> A

@@ -1,0 +1,8 @@
+graph LR
+    A[Notification System] --> B[Message Queue]
+    B --> C[Notification Service 1]
+    B --> D[Notification Service 2]
+    C --> E[User Device 1]
+    D --> F[User Device 2]
+    E --> G[Feedback Loop]
+    F --> G

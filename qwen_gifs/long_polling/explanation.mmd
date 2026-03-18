@@ -1,0 +1,6 @@
+graph LR
+    A[Client] --> B{Polling}
+    B -- No Data --> C[Client]
+    B -- Data Available --> D[Server responds with data]
+    D --> E[Client processes data]
+    E --> F[Client sends next poll request]

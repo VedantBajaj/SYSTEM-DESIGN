@@ -1,0 +1,5 @@
+graph LR
+    A[Client] --> B[Long Polling Server]
+    B --> C[Database]
+    D[Dependency Service] --> B
+    E[Network] --> B

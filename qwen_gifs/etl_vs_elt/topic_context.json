@@ -1,0 +1,10 @@
+{
+  "id": "etl-vs-elt",
+  "title": "ETL vs ELT",
+  "context": "ETL vs ELT is important because it directly affects system behavior under scale, failure, and real traffic variability.",
+  "scenario_questions": [
+    "Scenario 1: ETL vs ELT design works in staging but fails at 8x production load.",
+    "Scenario 2: A dependency outage impacts ETL vs ELT flow during peak traffic.",
+    "Scenario 3: Interviewer asks for a migration plan around ETL vs ELT."
+  ]
+}

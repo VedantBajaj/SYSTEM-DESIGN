@@ -1,0 +1,7 @@
+graph LR
+    A[Staging Environment] --> B[Message Queue]
+    C[Production Environment] --> D[Message Queue]
+    E[Dependency Service] --> F[Message Queue]
+
+    D -- High Load --> G[Queue Overflow]
+    G --> H[System Failure]

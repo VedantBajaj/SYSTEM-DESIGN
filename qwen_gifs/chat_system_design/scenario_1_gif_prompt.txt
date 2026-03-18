@@ -1,0 +1,29 @@
+Topic Name:
+Chat System Design
+
+Animation Type:
+scenario_1
+
+Core Concept:
+Scenario focus: Scenario 1: Chat System Design design works in staging but fails at 8x production load.
+
+Visual Components:
+- chat control surface
+- affects processing path
+- because outcome channel
+
+Animation Flow:
+1. Show the scenario trigger condition for Chat System Design: Scenario 1: Chat System Design design works in staging but fails at 8x production load.
+2. Animate how affects processing path changes behavior under this condition.
+3. Visualize system reaction with explicit state change (before/after).
+4. End with the scenario-specific outcome and learning point for beginners.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- This scenario must be distinct from explanation and other scenarios for Chat System Design.
+- Do NOT reuse the same state transition sequence used in another scenario file.

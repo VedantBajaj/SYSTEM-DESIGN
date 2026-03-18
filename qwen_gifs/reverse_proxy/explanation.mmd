@@ -1,0 +1,6 @@
+graph LR
+    A[Client] --> B[Reverse Proxy]
+    B --> C[Backend Server 1]
+    B --> D[Backend Server 2]
+    C --> E[Response to Client]
+    D --> E

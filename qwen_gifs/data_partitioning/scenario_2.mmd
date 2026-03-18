@@ -1,0 +1,7 @@
+graph LR
+    A[User Request] --> B[Frontend]
+    B --> C[Data Partitioning Service]
+    C --> D[Database]
+    D --> E[Bottleneck: Slow Query Execution]
+    E --> F[Database Performance Degradation]
+    F --> G[System Failure at Peak Traffic]

@@ -1,0 +1,11 @@
+graph LR
+    A[Staging Environment] --> B[Hot Keys and Skew Design]
+    C[8x Production Load] --> D{System Behavior}
+    E[Dependency Outage] --> F[Impact on Flow]
+    G[Migration Plan]
+    B --> D
+    D --> H[Failure at 8x Production Load]
+    E --> F
+    F --> I[Degraded Performance]
+    G --> J[Optimized Design for Scale]
+    J --> K[Avoidance of Skew]

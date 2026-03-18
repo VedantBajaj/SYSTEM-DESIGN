@@ -1,0 +1,6 @@
+graph LR;
+    A[Search System] --> B{Dependency Check};
+    B -- Dependency Available --> C[Process Request];
+    B -- Dependency Unavailable --> D[Fallback Mechanism];
+    D --> E[Failover to Secondary System];
+    E --> F[Resume Processing];

@@ -1,0 +1,8 @@
+graph LR
+    A[Data Lake] --> B[Staging]
+    C[Data Warehouse] --> D[Production]
+    E[Dependency Service] --> F[Data Lake]
+    G[Dependency Service] --> H[Data Warehouse]
+
+    B --> I[8x Production Load Failure]
+    D --> J[Success]

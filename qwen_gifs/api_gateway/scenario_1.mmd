@@ -1,0 +1,7 @@
+graph LR
+    A[API Gateway] --> B[Backend Service 1]
+    A --> C[Backend Service 2]
+    D[Staging Load] --> A
+    E[Production Load] --> A
+    F[8x Production Load] --> E
+    G[Dependency Outage] --> B

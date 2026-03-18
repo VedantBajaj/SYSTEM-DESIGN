@@ -1,0 +1,8 @@
+graph LR;
+    A[Schema Migration] --> B[Staging Success];
+    C[Production Load] --> D{Migration Failure};
+    D -- Failover --> E[Secondary Schema Migration];
+    E --> F[Recovery];
+    G[Dependency Outage] --> H{Migration Impact};
+    H -- Fallback --> I[Alternative Migration Path];
+    I --> J[Recovery];

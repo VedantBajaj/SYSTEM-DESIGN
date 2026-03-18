@@ -1,0 +1,65 @@
+{
+  "topic": "ACID vs BASE",
+  "animation_type": "explanation",
+  "core_mechanism": "ACID (Atomicity, Consistency, Isolation, Durability) vs BASE (Basically Available, Soft State, Eventual Consistency)",
+  "visual_components": [
+    "ACID Box",
+    "BASE Box",
+    "Database Icons",
+    "Transaction Flow"
+  ],
+  "slides": [
+    {
+      "title": "Introduction to ACID",
+      "subtitle": "Understanding the Key Properties",
+      "bullets": [
+        "Atomicity: All operations complete successfully or fail together.",
+        "Consistency: Data remains in a valid state throughout transactions.",
+        "Isolation: Transactions are isolated from each other.",
+        "Durability: Once committed, data persists even if system fails."
+      ]
+    },
+    {
+      "title": "Introduction to BASE",
+      "subtitle": "Trade-offs for Scalability and Availability",
+      "bullets": [
+        "Basically Available: System remains available most of the time.",
+        "Soft State: Data may not always be consistent across nodes.",
+        "Eventual Consistency: Data will eventually converge to a consistent state."
+      ]
+    },
+    {
+      "title": "ACID vs BASE in Practice",
+      "subtitle": "Comparing ACID and BASE for Different Use Cases",
+      "bullets": [
+        "ACID is suitable for applications requiring strong consistency, such as banking systems.",
+        "BASE is better for distributed systems that prioritize availability and scalability."
+      ]
+    },
+    {
+      "title": "Scenario 1: ACID vs BASE in Production",
+      "subtitle": "Failure at Scale",
+      "bullets": [
+        "ACID design works well in staging but fails under high load.",
+        "High concurrency leads to transaction failures and data inconsistencies."
+      ]
+    },
+    {
+      "title": "Scenario 2: Dependency Outage",
+      "subtitle": "Impact on ACID vs BASE Flow",
+      "bullets": [
+        "A dependency outage during peak traffic disrupts the flow of transactions.",
+        "ACID ensures strong consistency, but it may lead to system downtime."
+      ]
+    },
+    {
+      "title": "Scenario 3: Migration Plan",
+      "subtitle": "Transitioning from ACID to BASE",
+      "bullets": [
+        "Identify critical data and services that require strong consistency.",
+        "Migrate less critical components to a BASE architecture for scalability.",
+        "Implement hybrid solutions where necessary."
+      ]
+    }
+  ]
+}

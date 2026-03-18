@@ -1,0 +1,29 @@
+Topic Name:
+Replication
+
+Animation Type:
+frontpage
+
+Core Concept:
+Replication is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- primary database
+- replica nodes
+- replication log stream
+
+Animation Flow:
+1. Open with the topic title 'Replication' and a single-screen visual metaphor tied to replication.
+2. Animate primary database feeding into replica nodes to establish the main idea quickly.
+3. Show one clear transformation that reflects: Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.
+4. End with a concise takeaway banner using keywords: replication, affects, because.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must show the defining mechanism of Replication (not a generic backend flow).
+- Do NOT use interchangeable diagrams that could fit unrelated topics.

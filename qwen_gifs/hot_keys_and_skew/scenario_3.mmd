@@ -1,0 +1,7 @@
+graph LR
+    A[User Request] --> B[Hot Keys and Skew Service]
+    B --> C{Dependency Available?}
+    C -- Yes --> D[Process Request]
+    C -- No --> E[Failover to Backup Service]
+    D --> F[Response to User]
+    E --> F

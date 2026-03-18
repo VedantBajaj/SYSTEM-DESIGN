@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>System Design Quest</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <canvas id="starfield"></canvas>
+  <div class="bg-glow"></div>
+  <div class="bg-aurora" id="bgAurora"></div>
+  <div class="bg-grid" id="bgGrid"></div>
+  <div class="bg-code-rain" id="bgCodeRain"></div>
+  <div class="bg-interactive" id="bgInteractive"></div>
+
+  <div class="theme-switcher card-lite">
+    <button id="themeBtn" class="ghost" type="button">🎨 Theme</button>
+    <select id="themeSelect">
+      <option value="galaxy">Galaxy Night</option>
+      <option value="mint">Mint Classroom</option>
+      <option value="sunset">Sunset Arcade</option>
+    </select>
+  </div>
+
+  <main class="app">
+    <section id="dashboardView">
+      <section class="card title-row">
+        <h3>System Design Dashboard</h3>
+      </section>
+
+      <header class="hero card">
+        <div>
+          <p class="eyebrow">Welcome back, <strong id="userNameLabel">Learner</strong></p>
+          <h2>System Design Topic Flow</h2>
+          <p class="muted">Click any topic GIF to open that topic.</p>
+          <div class="stats">
+            <span>🎯 Total Score: <strong id="totalScore">0</strong></span>
+            <span>✅ Topics Completed: <strong id="topicsDone">0</strong></span>
+            <span>🔥 Current Streak: <strong id="streak">1</strong></span>
+          </div>
+        </div>
+        <div class="hero-art-wrap"><div class="muted">System Design Roadmap</div></div>
+      </header>
+
+      <section class="card intro-card">
+        <h3 id="frontTitle">What is System Design?</h3>
+        <p id="frontDesc1" class="muted"></p>
+        <p id="frontDesc2" class="muted"></p>
+
+      </section>
+
+      <section class="card">
+        <div class="title-row">
+          <h3>Topic Flow Map (Mermaid nodes)</h3>
+        </div>
+        <div id="topicFlowMap" class="topic-flow-map"></div>
+      </section>
+    </section>
+
+    <section id="topicView" class="hidden">
+      <header class="card topic-header">
+        <button id="backBtn" class="ghost">← Back to Topic Flow</button>
+        <h2 id="topicTitle">Topic</h2>
+        <p id="topicIntro" class="muted"></p>
+      </header>
+
+      <section class="card">
+        <h3>Architecture Flow</h3>
+        <div id="topicFlowContainer" class="flow-img"></div>
+      </section>
+
+      <section class="card">
+        <h3>Explain Like I’m 10</h3>
+        <div id="kidExplain" class="deep-dive"></div>
+      </section>
+
+      <section class="card"><h3>Detailed Explanation</h3><div id="deepDive" class="deep-dive"></div></section>
+      <section class="card"><h3>Keywords Glossary</h3><div id="keywordWrap"></div></section>
+      <section class="card"><h3>Interactive Scenarios</h3><div id="scenarioWrap"></div></section>
+      <section class="card"><h3>Mission Quiz</h3><div id="quizWrap"></div><p id="quizMsg" class="feedback"></p></section>
+      <section class="card"><h3>Interview Questions + Answers</h3><div id="interviewWrap" class="interview-wrap"></div></section>
+      <section class="card">
+        <div class="title-row">
+          <h3>Interview Focus Cards</h3>
+          <button id="copyAllInsightsBtn" class="ghost" type="button">Copy all</button>
+        </div>
+        <div id="insightCards" class="insight-cards"></div>
+        <p id="copyAllInsightsMsg" class="small muted"></p>
+      </section>
+
+      <section class="card topic-bottom-nav">
+        <button id="backBtnBottom" class="ghost">← Back to Topic Flow</button>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

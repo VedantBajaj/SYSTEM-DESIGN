@@ -1,0 +1,8 @@
+graph LR
+    A[Search System] --> B[Staging Environment]
+    B --> C{Load Test}
+    C -- Pass --> D[Production Deployment]
+    C -- Fail --> E[Investigate Failure]
+    E --> F[Identify Bottleneck]
+    F --> G[Optimize Code]
+    G --> H[Re-deploy to Production]

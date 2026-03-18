@@ -1,0 +1,10 @@
+{
+  "id": "cdn",
+  "title": "CDN",
+  "context": "CDN is important because it directly affects system behavior under scale, failure, and real traffic variability.",
+  "scenario_questions": [
+    "Scenario 1: CDN design works in staging but fails at 8x production load.",
+    "Scenario 2: A dependency outage impacts CDN flow during peak traffic.",
+    "Scenario 3: Interviewer asks for a migration plan around CDN."
+  ]
+}

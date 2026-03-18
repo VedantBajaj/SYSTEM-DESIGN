@@ -1,0 +1,29 @@
+Topic Name:
+Sharding
+
+Animation Type:
+frontpage
+
+Core Concept:
+Sharding is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- shard router
+- partition key / shard map
+- multiple shard databases
+
+Animation Flow:
+1. Open with the topic title 'Sharding' and a single-screen visual metaphor tied to sharding.
+2. Animate shard router feeding into partition key / shard map to establish the main idea quickly.
+3. Show one clear transformation that reflects: Input: key-based request. Output: routed query to correct shard and merged result if needed.
+4. End with a concise takeaway banner using keywords: sharding, affects, because.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must show partition key deciding destination shard.
+- Do NOT show replica lag/failover as the primary mechanism (that belongs to replication/HA).

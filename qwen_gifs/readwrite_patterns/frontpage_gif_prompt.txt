@@ -1,0 +1,29 @@
+Topic Name:
+Read/Write Patterns
+
+Animation Type:
+frontpage
+
+Core Concept:
+Read/Write Patterns is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- patterns control surface
+- read processing path
+- write outcome channel
+
+Animation Flow:
+1. Open with the topic title 'Read/Write Patterns' and a single-screen visual metaphor tied to patterns.
+2. Animate patterns control surface feeding into read processing path to establish the main idea quickly.
+3. Show one clear transformation that reflects: Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.
+4. End with a concise takeaway banner using keywords: patterns, read, write.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must show the defining mechanism of Read/Write Patterns (not a generic backend flow).
+- Do NOT use interchangeable diagrams that could fit unrelated topics.

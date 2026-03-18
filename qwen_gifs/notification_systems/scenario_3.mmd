@@ -1,0 +1,8 @@
+graph LR
+    A[Notification Service] --> B[Primary Database]
+    A --> C[Fallback Database]
+    D[Dependency Service] --> E[Application]
+    
+    style B fill:#ff9999,stroke:#333,stroke-width:4px
+    style C fill:#ccffcc,stroke:#333,stroke-width:4px
+    style D fill:#ffff99,stroke:#333,stroke-width:4px

@@ -1,0 +1,8 @@
+graph LR;
+    A[Staging Environment] --> B{Load Test};
+    B -- Success --> C[SQL Database];
+    B -- Failure --> D[NoSQL Database];
+    C --> E[High Load];
+    D --> F[Low Load];
+    E --> G[System Collapse];
+    F --> H[System Stability];

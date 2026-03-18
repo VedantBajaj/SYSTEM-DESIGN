@@ -1,0 +1,6 @@
+graph LR
+    A[Database] --> B[Application]
+    C[Dependency Service] --> D[Bottleneck]
+    E[Peak Traffic] --> F[Slow Response]
+    B --> D
+    D --> F

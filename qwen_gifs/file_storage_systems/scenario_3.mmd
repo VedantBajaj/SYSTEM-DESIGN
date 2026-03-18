@@ -1,0 +1,10 @@
+graph LR
+    A[File Storage System] --> B[Primary Node]
+    A --> C[Secondary Node]
+    B --> D[Client Request]
+    C --> D
+    D --> E[Response]
+    B --> F[Failover Trigger]
+    C --> F
+    F --> G[Switch to Secondary Node]
+    G --> H[New Response]

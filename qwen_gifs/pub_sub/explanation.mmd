@@ -1,0 +1,6 @@
+graph LR
+    A[Publisher] -->|Publishes messages| B[Topic]
+    C[Subscriber 1] -->|Subscribes to Topic| B
+    D[Subscriber 2] -->|Subscribes to Topic| B
+    E[Message] -->|Delivered to Subscribers| C
+    F[Message] -->|Delivered to Subscribers| D

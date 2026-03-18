@@ -1,0 +1,14 @@
+graph LR
+    A[User Request] --> B[Frontend]
+    B --> C[Message Queue]
+    C --> D[Backend Service 1]
+    D --> E[Database]
+
+    subgraph Bottleneck
+        F[Backend Service 2]
+        F --> E
+    end
+
+    C --> G[Load Balancer]
+    G --> H[Backend Service 3]
+    H --> E

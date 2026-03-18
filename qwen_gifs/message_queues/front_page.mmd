@@ -1,0 +1,6 @@
+graph LR
+    A[Message Queue] --> B[Producer]
+    C[Consumer] --> D[Message Queue]
+    E[Broker] --> A
+    E --> C
+    F[Dead Letter Queue] --> A

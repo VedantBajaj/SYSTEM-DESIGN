@@ -1,0 +1,8 @@
+graph LR
+    A[User Request] --> B[Load Balancer]
+    B --> C{High Traffic?}
+    C -- Yes --> D[Dependency Service]
+    D --> E[Failure]
+    C -- No --> F[Normal Operation]
+    F --> G[System Response]
+    E --> H[Degraded Performance]

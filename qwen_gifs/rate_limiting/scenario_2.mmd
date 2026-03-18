@@ -1,0 +1,5 @@
+graph LR
+    A[Rate Limiting Service] --> B[Dependency Service]
+    C[Peak Traffic] --> A
+    D[Bottleneck] --> B
+    E[Scale Out] --> B

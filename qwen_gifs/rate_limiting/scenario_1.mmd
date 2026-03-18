@@ -1,0 +1,9 @@
+graph LR
+    A[Staging Environment] --> B{Rate Limiting}
+    C[Production Environment] --> D{Rate Limiting}
+    E[Dependency Service] --> F{Rate Limiting}
+
+    B -- "Works" --> G[Success]
+    D -- "Fails at 8x load" --> H[Failure]
+
+    F -- "Outage during peak traffic" --> I[Impact on Rate Limiting]

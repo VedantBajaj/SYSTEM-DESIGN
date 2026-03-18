@@ -1,0 +1,6 @@
+graph LR
+    A[Event Source] --> B[Message Broker]
+    B --> C[Consumer Service 1]
+    B --> D[Consumer Service 2]
+    C --> E[Database]
+    D --> F[External API]

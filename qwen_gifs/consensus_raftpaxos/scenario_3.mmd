@@ -1,0 +1,14 @@
+graph LR
+    A[Consensus (Raft/Paxos)] --> B[Production Load]
+    B --> C{Load Test}
+    C -- Pass --> D[Staging Success]
+    C -- Fail --> E[8x Production Failure]
+
+    F[Dependency Outage] --> G[Peak Traffic]
+    G --> H{Outage Impact}
+    H -- No Impact --> I[Consensus Continues]
+    H -- Impact --> J[Consensus Failure]
+
+    K[Migration Plan] --> L[Failover Mechanism]
+    L --> M[Raft/Paxos Recovery]
+    M --> N[Reliability Restored]

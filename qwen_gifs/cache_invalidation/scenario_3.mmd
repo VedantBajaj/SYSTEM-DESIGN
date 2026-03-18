@@ -1,0 +1,11 @@
+graph LR
+    A[Cache Invalidation Service] --> B[Primary Cache]
+    A --> C[Secondary Cache]
+    B --> D[Database]
+    C --> D
+
+    E[Dependency Outage] --> F[Failover Mechanism]
+    F --> G[Recovery Path]
+
+    B -- Failure -> H[Fallback to Secondary Cache]
+    C -- Failure -> I[Manual Intervention Required]

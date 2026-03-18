@@ -1,0 +1,9 @@
+graph LR
+    A[Batch Processing] --> B[Dependency Service]
+    C[Stream Processing] --> D[Dependency Service]
+
+    B --> E[Failure]
+    D --> F[Failover to Local Cache]
+
+    E --> G[Recovery: Retry Batch Job]
+    F --> H[Recovery: Use Cached Data]

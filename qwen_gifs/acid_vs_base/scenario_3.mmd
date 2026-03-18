@@ -1,0 +1,8 @@
+graph LR
+    A[User Request] --> B[Application Server]
+    B --> C[Database (ACID)]
+    C --> D{Failure}
+    D -- Timeout --> E[Fallback Database (BASE)]
+    E --> F[Recovery Process]
+    F --> G[Resume Service]
+    G --> H[User Response]

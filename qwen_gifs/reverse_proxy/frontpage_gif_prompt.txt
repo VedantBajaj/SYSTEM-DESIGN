@@ -1,0 +1,29 @@
+Topic Name:
+Reverse Proxy
+
+Animation Type:
+frontpage
+
+Core Concept:
+Reverse Proxy is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- proxy control surface
+- reverse processing path
+- affects outcome channel
+
+Animation Flow:
+1. Open with the topic title 'Reverse Proxy' and a single-screen visual metaphor tied to proxy.
+2. Animate proxy control surface feeding into reverse processing path to establish the main idea quickly.
+3. Show one clear transformation that reflects: Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.
+4. End with a concise takeaway banner using keywords: proxy, reverse, affects.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must show the defining mechanism of Reverse Proxy (not a generic backend flow).
+- Do NOT use interchangeable diagrams that could fit unrelated topics.

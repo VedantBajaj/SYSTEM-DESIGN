@@ -1,0 +1,15 @@
+graph LR
+    A[User] --> B[API Gateway]
+    B --> C[Load Balancer]
+    C --> D{Traffic Growth}
+    D -- High Traffic --> E[App Servers 1]
+    D -- High Traffic --> F[App Servers 2]
+    D -- Low Traffic --> G[App Servers 3]
+    E --> H[Database]
+    F --> I[Database]
+    G --> J[Database]
+    H --> K[Authentication Service]
+    I --> K
+    J --> K
+    K --> L[Cache]
+    L --> M[User]

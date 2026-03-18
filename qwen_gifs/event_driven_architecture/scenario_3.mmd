@@ -1,0 +1,17 @@
+graph LR
+    A[Event-Driven Architecture] --> B[Service A]
+    A --> C[Service B]
+    B --> D[Database]
+    C --> E[External API]
+
+    D -- Failure --> F[Failover Database]
+    E -- Outage --> G[Fallback API]
+
+    B --> H[Monitoring System]
+    C --> I[Logging Service]
+
+    H --> J[Alerts]
+    I --> K[Audit Logs]
+
+    J --> L[Recovery Team]
+    K --> M[Issue Tracking]

@@ -1,0 +1,7 @@
+graph LR
+    A[Autoscaling] --> B[Monitor]
+    B --> C{Load exceeds threshold?}
+    C -- Yes --> D[Scale up]
+    C -- No --> E[Scale down]
+    D --> F[Add instances]
+    E --> G[Remove instances]

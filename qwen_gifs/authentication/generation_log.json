@@ -1,0 +1,53 @@
+{
+  "topic_folder": "authentication",
+  "context_file": "D:\\system_design\\qwen_gifs\\authentication\\context.txt",
+  "model": "qwen2.5-7b-instruct",
+  "api_url": "http://127.0.0.1:1234/v1/chat/completions",
+  "diagrams": [
+    {
+      "diagram_kind": "front_page",
+      "mmd_file": "front_page.mmd",
+      "png_file": "front_page.png",
+      "generation_success": true,
+      "generation_message": "Success on attempt 1",
+      "render_success": false,
+      "render_message": "[WinError 2] The system cannot find the file specified"
+    },
+    {
+      "diagram_kind": "explanation",
+      "mmd_file": "explanation.mmd",
+      "png_file": "explanation.png",
+      "generation_success": true,
+      "generation_message": "Success on attempt 1",
+      "render_success": false,
+      "render_message": "[WinError 2] The system cannot find the file specified"
+    },
+    {
+      "diagram_kind": "scenario_1",
+      "mmd_file": "scenario_1.mmd",
+      "png_file": "scenario_1.png",
+      "generation_success": true,
+      "generation_message": "Success on attempt 1",
+      "render_success": false,
+      "render_message": "[WinError 2] The system cannot find the file specified"
+    },
+    {
+      "diagram_kind": "scenario_2",
+      "mmd_file": "scenario_2.mmd",
+      "png_file": "scenario_2.png",
+      "generation_success": true,
+      "generation_message": "Success on attempt 1",
+      "render_success": false,
+      "render_message": "[WinError 2] The system cannot find the file specified"
+    },
+    {
+      "diagram_kind": "scenario_3",
+      "mmd_file": "scenario_3.mmd",
+      "png_file": "scenario_3.png",
+      "generation_success": true,
+      "generation_message": "Success on attempt 1",
+      "render_success": false,
+      "render_message": "[WinError 2] The system cannot find the file specified"
+    }
+  ]
+}

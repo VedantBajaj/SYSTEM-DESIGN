@@ -1,0 +1,8 @@
+graph LR
+    A[User] --> B[Recommendation Engine]
+    B --> C[Content Database]
+    B --> D[User Profile Store]
+    C --> B
+    D --> B
+    B --> E[Recommendations API]
+    E --> F[Frontend]

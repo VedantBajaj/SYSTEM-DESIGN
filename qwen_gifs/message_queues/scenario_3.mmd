@@ -1,0 +1,6 @@
+graph LR
+    A[Message Queue] --> B[Consumer]
+    C[Backup Message Queue] --> D[Failover Consumer]
+
+    style A fill:#f96,stroke:#333,stroke-width:4px
+    style C fill:#6f9,stroke:#333,stroke-width:4px

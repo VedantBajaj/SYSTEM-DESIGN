@@ -1,0 +1,48 @@
+{
+  "topic_name": "sharding",
+  "context_file": "D:\\system_design\\qwen_gifs\\sharding\\context.txt",
+  "model": "qwen2.5-coder-7b-instruct",
+  "api_url": "http://127.0.0.1:1234/v1/chat/completions",
+  "diagrams": {
+    "front_page": {
+      "generation_success": true,
+      "generation_message": "Success on attempt 1",
+      "render_success": false,
+      "render_message": "[WinError 2] The system cannot find the file specified",
+      "mmd_file": "front_page.mmd",
+      "png_file": "front_page.png"
+    },
+    "explanation": {
+      "generation_success": true,
+      "generation_message": "Success on attempt 1",
+      "render_success": false,
+      "render_message": "[WinError 2] The system cannot find the file specified",
+      "mmd_file": "explanation.mmd",
+      "png_file": "explanation.png"
+    },
+    "scenario_1": {
+      "generation_success": true,
+      "generation_message": "Success on attempt 1",
+      "render_success": false,
+      "render_message": "[WinError 2] The system cannot find the file specified",
+      "mmd_file": "scenario_1.mmd",
+      "png_file": "scenario_1.png"
+    },
+    "scenario_2": {
+      "generation_success": true,
+      "generation_message": "Success on attempt 1",
+      "render_success": false,
+      "render_message": "[WinError 2] The system cannot find the file specified",
+      "mmd_file": "scenario_2.mmd",
+      "png_file": "scenario_2.png"
+    },
+    "scenario_3": {
+      "generation_success": true,
+      "generation_message": "Success on attempt 1",
+      "render_success": false,
+      "render_message": "[WinError 2] The system cannot find the file specified",
+      "mmd_file": "scenario_3.mmd",
+      "png_file": "scenario_3.png"
+    }
+  }
+}

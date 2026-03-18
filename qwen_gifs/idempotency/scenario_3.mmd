@@ -1,0 +1,8 @@
+graph LR
+    A[User Request] --> B[Frontend]
+    B --> C[Idempotent Service]
+    C --> D[Database]
+
+    D -- Failure --> E[Failover Database]
+    E --> F[Recovery Service]
+    F --> G[User Notification]

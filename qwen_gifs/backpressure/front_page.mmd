@@ -1,0 +1,10 @@
+graph LR;
+    A[Backpressure] --> B[System];
+    B --> C[Load Balancer];
+    C --> D[Service A];
+    C --> E[Service B];
+    D --> F[Database];
+    E --> G[Caching Layer];
+    F --> H[Queue];
+    G --> I[Processing Unit];
+    H --> J[Consumer];

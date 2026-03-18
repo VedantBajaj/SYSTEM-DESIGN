@@ -1,0 +1,11 @@
+graph LR
+    A[Data Lake] --> B[Query Engine]
+    C[Data Warehouse] --> D[Query Engine]
+
+    B --> E[Slow Response Time]
+    D --> F[Slow Response Time]
+
+    E --> G[Bottleneck]
+    F --> G
+
+    G --> H[Scale Out Query Engines]

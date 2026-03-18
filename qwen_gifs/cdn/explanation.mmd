@@ -1,0 +1,7 @@
+graph LR
+    A[User Request] --> B(CDN Cache)
+    B --> C{Hit?}
+    C -- Yes --> D[Bypass CDN]
+    C -- No --> E[Fetch from Origin Server]
+    E --> F[CACHE the Response]
+    F --> G[Return to User]

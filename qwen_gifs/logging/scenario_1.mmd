@@ -1,0 +1,7 @@
+graph LR
+    A[Application] --> B[Staging Environment]
+    C[Logging System] --> B
+    D[Production Environment] --> E[Dependency]
+    F[Logging System] --> D
+    G[Failure at 8x Production Load] --> F
+    H[Optimize Logging Configuration] --> C

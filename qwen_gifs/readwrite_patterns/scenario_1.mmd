@@ -1,0 +1,10 @@
+graph LR
+    A[Staging Environment] --> B{Read/Write Patterns}
+    C[Production Environment] --> D{Read/Write Patterns}
+
+    B -- Works fine --> E[No issues]
+    D -- Fails at 8x load --> F[High traffic, limited resources]
+
+    F --> G[Scale out solution]
+    G --> H[Add more read replicas]
+    G --> I[Optimize write operations]

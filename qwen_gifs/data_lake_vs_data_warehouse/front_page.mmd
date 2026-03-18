@@ -1,0 +1,6 @@
+graph LR;
+    DataLake -->|Staging| DataWarehouse;
+    DataLake -->|Production| DataWarehouse;
+    Dependency -->|Impact| DataWarehouse;
+    MigrationPlan -->|From| DataLake;
+    MigrationPlan -->|To| DataWarehouse;

@@ -1,0 +1,29 @@
+Topic Name:
+Data Lake vs Data Warehouse
+
+Animation Type:
+frontpage
+
+Core Concept:
+Data Lake vs Data Warehouse is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- data control surface
+- lake processing path
+- warehouse outcome channel
+
+Animation Flow:
+1. Open with the topic title 'Data Lake vs Data Warehouse' and a single-screen visual metaphor tied to data.
+2. Animate data control surface feeding into lake processing path to establish the main idea quickly.
+3. Show one clear transformation that reflects: Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.
+4. End with a concise takeaway banner using keywords: data, lake, warehouse.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must show the defining mechanism of Data Lake vs Data Warehouse (not a generic backend flow).
+- Do NOT use interchangeable diagrams that could fit unrelated topics.

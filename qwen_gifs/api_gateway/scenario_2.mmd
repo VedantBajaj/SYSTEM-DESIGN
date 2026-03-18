@@ -1,0 +1,7 @@
+graph LR
+    A[API Gateway] --> B[Backend Service]
+    C[Peak Traffic] --> D[Bottleneck: Slow Backend Response]
+    E[Scale Solution: Load Balancer] --> F[Multiple Backend Instances]
+    G[Load Balancer] --> H[Backend Service 1]
+    G --> I[Backend Service 2]
+    G --> J[Backend Service 3]

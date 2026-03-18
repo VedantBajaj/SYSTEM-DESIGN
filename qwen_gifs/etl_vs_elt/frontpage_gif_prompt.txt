@@ -1,0 +1,29 @@
+Topic Name:
+ETL vs ELT
+
+Animation Type:
+frontpage
+
+Core Concept:
+ETL vs ELT is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- affects control surface
+- because processing path
+- behavior outcome channel
+
+Animation Flow:
+1. Open with the topic title 'ETL vs ELT' and a single-screen visual metaphor tied to affects.
+2. Animate affects control surface feeding into because processing path to establish the main idea quickly.
+3. Show one clear transformation that reflects: Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.
+4. End with a concise takeaway banner using keywords: affects, because, behavior.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must show the defining mechanism of ETL vs ELT (not a generic backend flow).
+- Do NOT use interchangeable diagrams that could fit unrelated topics.

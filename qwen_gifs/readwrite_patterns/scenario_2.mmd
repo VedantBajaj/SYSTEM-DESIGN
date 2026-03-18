@@ -1,0 +1,8 @@
+graph LR
+    A[User Request] --> B[Frontend Server]
+    B --> C[Database]
+    C --> D[Dependency Service]
+    D --> C
+    C --> E[Response to User]
+    F[Scale Out] --> B
+    G[Bottleneck: Dependency Service]

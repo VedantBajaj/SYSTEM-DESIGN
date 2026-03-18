@@ -1,0 +1,7 @@
+flowchart LR
+    A[Staging Environment] --> B{Load Testing}
+    B -- Success --> C[Observability Design]
+    B -- Failure --> D[8x Production Load]
+
+    E[Production Environment] --> F{Peak Traffic}
+    F -- Dependency Outage --> G[Impact on Observability Flow]

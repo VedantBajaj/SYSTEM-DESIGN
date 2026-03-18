@@ -1,0 +1,8 @@
+graph LR
+    A[Client] --> B[WebSocket Server]
+    B --> C[Message 1]
+    C --> D[Client]
+    D --> E[Server Response]
+    E --> F[WebSocket Server]
+    F --> G[Message 2]
+    G --> H[Client]

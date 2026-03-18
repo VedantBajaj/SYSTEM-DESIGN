@@ -1,0 +1,15 @@
+graph LR
+    A[User Request] --> B[Staging Environment]
+    B --> C{Idempotency Check}
+    C -- Success --> D[Database Update]
+    C -- Failure --> E[Retry Mechanism]
+
+    subgraph Production Load
+        F[User Request] --> G[Production Environment]
+        G --> H{Idempotency Check}
+        H -- Success --> I[Database Update]
+        H -- Failure --> J[Error]
+    end
+
+    E --> K[Staging Retry Logic]
+    J --> L[Notification System]

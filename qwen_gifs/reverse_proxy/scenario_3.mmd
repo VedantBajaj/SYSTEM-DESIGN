@@ -1,0 +1,9 @@
+graph LR
+    A[Reverse Proxy] --> B[Backend Service 1]
+    A --> C[Backend Service 2]
+    B --> D[User]
+    C --> D
+    E[Failover Proxy] --> F[Backup Backend Service 1]
+    E --> G[Backup Backend Service 2]
+    F --> D
+    G --> D

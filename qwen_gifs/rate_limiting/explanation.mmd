@@ -1,0 +1,5 @@
+graph LR;
+    A[Request] --> B(Rate Limiter);
+    B --> C{Allow Request?};
+    C -- Yes --> D[Process Request];
+    C -- No --> E[Reject Request];

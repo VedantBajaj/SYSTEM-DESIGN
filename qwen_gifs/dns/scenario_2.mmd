@@ -1,0 +1,8 @@
+graph LR
+    A[User] --> B[DNS Resolver]
+    B --> C[Authoritative DNS Server]
+    C --> D[Dependency Service]
+
+    style B fill:#f96,stroke:#333,stroke-width:4px
+    style C fill:#6f9,stroke:#333,stroke-width:4px
+    style D fill:#9f6,stroke:#333,stroke-width:4px

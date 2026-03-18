@@ -1,0 +1,8 @@
+graph LR
+    A[Client] --> B[Proposer]
+    B --> C{Leader?}
+    C -- Yes --> D[Log Entry Appended]
+    C -- No --> E[Voting for Leader]
+    E --> F[Leader Election]
+    F --> G[New Leader]
+    G --> H[Log Entry Appended]

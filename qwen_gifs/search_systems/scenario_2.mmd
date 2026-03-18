@@ -1,0 +1,8 @@
+graph LR
+    A[Search System] --> B[User Request]
+    B --> C[Frontend Server]
+    C --> D[Database]
+    D --> E[Bottleneck: Slow Query]
+    E --> F[Database Response]
+    F --> C
+    C --> G[Slow Response to User]

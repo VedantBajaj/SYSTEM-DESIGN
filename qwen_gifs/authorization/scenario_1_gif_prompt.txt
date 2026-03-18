@@ -1,0 +1,29 @@
+Topic Name:
+Authorization
+
+Animation Type:
+scenario_1
+
+Core Concept:
+Scenario focus: Scenario 1: Authorization design works in staging but fails at 8x production load.
+
+Visual Components:
+- user credentials or token
+- identity provider
+- protected service endpoint
+
+Animation Flow:
+1. Show the scenario trigger condition for Authorization: Scenario 1: Authorization design works in staging but fails at 8x production load.
+2. Animate how identity provider changes behavior under this condition.
+3. Visualize system reaction with explicit state change (before/after).
+4. End with the scenario-specific outcome and learning point for beginners.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- This scenario must be distinct from explanation and other scenarios for Authorization.
+- Do NOT reuse the same state transition sequence used in another scenario file.

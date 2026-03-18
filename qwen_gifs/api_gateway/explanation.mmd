@@ -1,0 +1,8 @@
+graph LR
+    A[API Gateway] --> B[Request]
+    B --> C[Routing Rules]
+    C --> D[Service 1]
+    C --> E[Service 2]
+    D --> F[Response]
+    E --> F
+    F --> G[Client]

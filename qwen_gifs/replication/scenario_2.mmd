@@ -1,0 +1,7 @@
+graph LR
+    A[Application] -->|High traffic| B[Replication Node 1]
+    A -->|High traffic| C[Replication Node 2]
+    B --> D[Database]
+    C --> D
+    D --> E[Dependency Service]
+    E --> F[Response to Application]

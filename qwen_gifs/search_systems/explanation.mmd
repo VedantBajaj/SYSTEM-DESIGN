@@ -1,0 +1,9 @@
+graph LR
+    A[Search System] --> B[Staging]
+    B --> C{Load Test}
+    C -- Pass --> D[Production]
+    C -- Fail --> E[Troubleshoot]
+    A --> F[Dependencies]
+    F --> G{Outage}
+    G -- Yes --> H[Failover]
+    G -- No --> I[Continue]

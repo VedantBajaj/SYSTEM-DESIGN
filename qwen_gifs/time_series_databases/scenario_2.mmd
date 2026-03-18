@@ -1,0 +1,13 @@
+graph LR
+    A[Time-Series Database] --> B[User Requests]
+    B --> C{Load Balancer}
+    C --> D[Frontend Server]
+    D --> E[Database Connection Pool]
+    E --> F[Database]
+
+    subgraph Bottleneck
+        F --> G[CPU Usage]
+    end
+
+    G --> H{Scale Out}
+    H --> I[Add More Database Instances]

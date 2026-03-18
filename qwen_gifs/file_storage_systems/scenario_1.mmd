@@ -1,0 +1,5 @@
+graph LR
+    A[Staging Environment] --> B[File Storage System]
+    C[Production Environment] --> D[File Storage System]
+    B --> E[Success]
+    D --> F[Failure at 8x Load]

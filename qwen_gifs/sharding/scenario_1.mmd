@@ -1,0 +1,7 @@
+graph LR
+    A[Staging Environment] --> B{Sharding Design}
+    B -- Works --> C[8x Production Load]
+    B -- Fails --> D[Investigate Failure]
+    D --> E[Identify Bottlenecks]
+    E --> F[Optimize Sharding Strategy]
+    F --> G[Retry at 8x Production Load]

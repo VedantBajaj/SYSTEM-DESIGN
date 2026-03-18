@@ -1,0 +1,8 @@
+graph LR
+    A[Producer] --> B[Buffer]
+    B --> C[Consumer]
+    D[Backpressure] --> B
+    B --> E[Flow Control]
+    E --> C
+    F[Dependency Outage] --> B
+    B --> G[Pause/Resume]

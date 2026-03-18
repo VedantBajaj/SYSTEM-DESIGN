@@ -1,0 +1,29 @@
+Topic Name:
+Object Storage
+
+Animation Type:
+scenario_3
+
+Core Concept:
+Scenario focus: Scenario 3: Interviewer asks for a migration plan around Object Storage.
+
+Visual Components:
+- object control surface
+- storage processing path
+- affects outcome channel
+
+Animation Flow:
+1. Show the scenario trigger condition for Object Storage: Scenario 3: Interviewer asks for a migration plan around Object Storage.
+2. Animate how storage processing path changes behavior under this condition.
+3. Visualize system reaction with explicit state change (before/after).
+4. End with the scenario-specific outcome and learning point for beginners.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- This scenario must be distinct from explanation and other scenarios for Object Storage.
+- Do NOT reuse the same state transition sequence used in another scenario file.

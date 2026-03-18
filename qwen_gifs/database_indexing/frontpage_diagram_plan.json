@@ -1,0 +1,72 @@
+{
+  "topic": "Database Indexing",
+  "animation_type": "frontpage",
+  "title": "Understanding Database Indexing",
+  "subtitle": "Key Components and Their Roles",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "Client",
+      "type": "client",
+      "x": 0.12,
+      "y": 0.45
+    },
+    {
+      "id": "n2",
+      "label": "API Gateway",
+      "type": "gateway",
+      "x": 0.32,
+      "y": 0.45
+    },
+    {
+      "id": "n3",
+      "label": "Database",
+      "type": "database",
+      "x": 0.72,
+      "y": 0.45
+    }
+  ],
+  "edges": [
+    {
+      "from": "n1",
+      "to": "n2",
+      "label": "request"
+    },
+    {
+      "from": "n2",
+      "to": "n3",
+      "label": "query"
+    }
+  ],
+  "frames": [
+    {
+      "caption": "Client makes a request to the API Gateway.",
+      "active_nodes": [
+        "n1"
+      ],
+      "active_edges": []
+    },
+    {
+      "caption": "API Gateway receives the request and forwards it to the Database.",
+      "active_nodes": [
+        "n1",
+        "n2"
+      ],
+      "active_edges": [
+        "n1->n2"
+      ]
+    },
+    {
+      "caption": "Database processes the query, using Indexing for faster retrieval.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n3"
+      ]
+    }
+  ]
+}

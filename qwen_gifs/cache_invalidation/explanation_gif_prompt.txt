@@ -1,0 +1,29 @@
+Topic Name:
+Cache Invalidation
+
+Animation Type:
+explanation
+
+Core Concept:
+Cache Invalidation is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- client read/write requests
+- cache layer with hit/miss
+- database as source of truth
+
+Animation Flow:
+1. Start from input conditions and label all components for Cache Invalidation.
+2. Animate step-by-step interactions among client read/write requests, cache layer with hit/miss, and database as source of truth.
+3. Highlight the core mechanism explicitly: Cache Invalidation is important because it directly affects system behavior under scale, failure, and real traffic variability.
+4. Conclude with expected output and why it helps in practice (Input: read request -> first check cache. Output: fast cache hit response or DB fetch then cache fill.).
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must teach Cache Invalidation using exact mechanism terms: cache, invalidation, affects, because.
+- Do NOT collapse this into a generic pipeline that could fit another topic.

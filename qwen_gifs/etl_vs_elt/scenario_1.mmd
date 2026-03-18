@@ -1,0 +1,7 @@
+graph LR
+    A[ETL System] --> B[Staging Environment]
+    B --> C[Production Load x8]
+    C --> D[Failure]
+    E[ELT System] --> F[Staging Environment]
+    F --> G[Production Load x8]
+    G --> H[Success]

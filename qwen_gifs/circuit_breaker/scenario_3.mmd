@@ -1,0 +1,17 @@
+graph LR
+    A[Application] --> B[Circuit Breaker]
+    B --> C[Service 1]
+    B --> D[Service 2]
+
+    C --> E{Health Check}
+    E -- Healthy --> F[Success]
+    E -- Unhealthy --> G[Failover to Backup Service]
+
+    D --> H{Health Check}
+    H -- Healthy --> I[Success]
+    H -- Unhealthy --> J[Fallback Response]
+
+    F --> K[User]
+    I --> K
+    G --> L[Backup Service]
+    J --> K

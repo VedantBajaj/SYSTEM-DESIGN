@@ -1,0 +1,21 @@
+graph LR
+    A[Staging Load Balancer] --> B[Backend Servers]
+    C[Production Load Balancer] --> D[Backend Servers]
+    E[Dependency Service] --> F[Application Server]
+    G[User Traffic]
+
+    subgraph Staging
+        A --> B
+        G --> A
+    end
+
+    subgraph Production
+        C --> D
+        G --> C
+        F --> E
+    end
+
+    classDef staging fill:#f96,stroke:#333,stroke-width:4px
+    classDef production fill:#6f9,stroke:#333,stroke-width:4px
+    class A,B,C,D stage
+    class E,F prod

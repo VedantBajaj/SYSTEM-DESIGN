@@ -1,0 +1,7 @@
+graph LR
+    A[User Request] --> B(CDN Cache)
+    B --> C[Origin Server]
+    D[Dependency Service] --> C
+
+    style B fill:#f96,stroke:#333,stroke-width:4px
+    style C fill:#6f9,stroke:#333,stroke-width:4px

@@ -1,0 +1,6 @@
+graph LR
+    A[Request] --> B{Idempotent?}
+    B -- Yes --> C[Process]
+    B -- No --> D[Retry/Log]
+    C --> E[Response]
+    D --> E

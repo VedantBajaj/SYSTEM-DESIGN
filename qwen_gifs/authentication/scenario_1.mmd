@@ -1,0 +1,7 @@
+graph LR
+    User -->|Request| LoadBalancer
+    LoadBalancer -->|Authenticate| AuthServer1
+    AuthServer1 -->|Validation Result| LoadBalancer
+    LoadBalancer -->|Response| User
+
+    style AuthServer1 fill:#f96,stroke:#333,stroke-width:4px

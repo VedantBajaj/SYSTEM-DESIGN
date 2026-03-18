@@ -1,0 +1,7 @@
+graph LR
+    A[Staging Environment] --> B[Schema Migration Works]
+    C[Production Environment] --> D{8x Load}
+    D -->|Fails| E[Migration Fails]
+    F --> G[Investigate Dependencies]
+    H[Identify Outage] --> I[Fix Dependency]
+    J[Retry Migration] --> K[Success]

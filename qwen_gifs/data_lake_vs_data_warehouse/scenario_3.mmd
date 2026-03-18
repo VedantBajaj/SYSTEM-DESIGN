@@ -1,0 +1,13 @@
+graph LR
+    A[Data Lake] --> B[Processing]
+    C[Data Warehouse] --> D[Processing]
+    E[Failover Mechanism] --> F[Recovery]
+    G[Dependency Outage] --> H[Impact on Data Lake]
+    I[Dependency Outage] --> J[Impact on Data Warehouse]
+    H --> K[Failover Triggered]
+    J --> L[Failover Triggered]
+    K --> M[Processing via Failover Mechanism]
+    L --> N[Processing via Failover Mechanism]
+    F --> O[Recovery Completed]
+    M --> P[Service Restored]
+    N --> Q[Service Restored]

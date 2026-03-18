@@ -1,0 +1,12 @@
+graph LR
+    A[News Feed Design] --> B[Staging Environment]
+    A --> C[Production Environment]
+    B --> D{Load Test}
+    C --> E{Real Traffic Load}
+    D --> F[Success]
+    E --> G[Failure]
+    G --> H[Investigate]
+    H --> I[Identify Bottleneck]
+    I --> J[Optimize Code]
+    J --> K[Re-test in Staging]
+    K --> L[Deploy to Production]

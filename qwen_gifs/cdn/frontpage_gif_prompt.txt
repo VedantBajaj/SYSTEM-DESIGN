@@ -1,0 +1,29 @@
+Topic Name:
+CDN
+
+Animation Type:
+frontpage
+
+Core Concept:
+CDN is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- end users by region
+- edge cache nodes
+- origin server
+
+Animation Flow:
+1. Open with the topic title 'CDN' and a single-screen visual metaphor tied to affects.
+2. Animate end users by region feeding into edge cache nodes to establish the main idea quickly.
+3. Show one clear transformation that reflects: Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.
+4. End with a concise takeaway banner using keywords: affects, because, behavior.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must show the defining mechanism of CDN (not a generic backend flow).
+- Do NOT use interchangeable diagrams that could fit unrelated topics.

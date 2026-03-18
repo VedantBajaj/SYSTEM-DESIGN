@@ -1,0 +1,88 @@
+{
+  "topic": "Disaster Recovery",
+  "animation_type": "explanation",
+  "title": "Understanding Disaster Recovery Architecture",
+  "subtitle": "A comprehensive guide to ensuring system resilience under failure and high load.",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "Client",
+      "type": "client",
+      "x": 0.12,
+      "y": 0.45
+    },
+    {
+      "id": "n2",
+      "label": "API Gateway",
+      "type": "gateway",
+      "x": 0.32,
+      "y": 0.45
+    },
+    {
+      "id": "n3",
+      "label": "Primary Database",
+      "type": "database",
+      "x": 0.52,
+      "y": 0.45
+    },
+    {
+      "id": "n4",
+      "label": "Replica Database",
+      "type": "database",
+      "x": 0.72,
+      "y": 0.45
+    }
+  ],
+  "edges": [
+    {
+      "from": "n1",
+      "to": "n2",
+      "label": "request"
+    },
+    {
+      "from": "n2",
+      "to": "n3",
+      "label": "write request"
+    },
+    {
+      "from": "n2",
+      "to": "n4",
+      "label": "write request"
+    }
+  ],
+  "frames": [
+    {
+      "caption": "Client sends a request to the API Gateway.",
+      "active_nodes": [
+        "n1"
+      ],
+      "active_edges": []
+    },
+    {
+      "caption": "API Gateway receives the request and forwards it to the Primary Database for write operations.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n3"
+      ]
+    },
+    {
+      "caption": "Replica Database is updated asynchronously to ensure data consistency.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n3",
+        "n4"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n3",
+        "n2->n4"
+      ]
+    }
+  ]
+}

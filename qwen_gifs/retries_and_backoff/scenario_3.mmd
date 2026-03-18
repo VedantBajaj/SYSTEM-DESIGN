@@ -1,0 +1,16 @@
+graph LR
+    A[User Request] --> B[Service]
+    B --> C{Success?}
+    C -- Yes --> D[Response to User]
+    C -- No --> E[Retry Attempt 1]
+    E --> F{Success?}
+    F -- Yes --> D
+    F -- No --> G[Retry Attempt 2]
+    G --> H{Success?}
+    H -- Yes --> D
+    H -- No --> I[Exponential Backoff]
+    I --> J[Retry Attempt 3]
+    J --> K{Success?}
+    K -- Yes --> D
+    K -- No --> L[Failover to Secondary Service]
+    L --> M[Response to User]

@@ -1,0 +1,22 @@
+graph LR
+    A[Monolith] --> B[Service A]
+    A --> C[Service B]
+    B --> D[Database 1]
+    C --> E[Database 2]
+
+    F[Microservices] --> G[Service X]
+    F --> H[Service Y]
+    G --> I[Database A]
+    H --> J[Database B]
+
+    B -- Outage --> K[Failover to Service A']
+    C -- Outage --> L[Failover to Service B']
+
+    G -- Outage --> M[Fallback to Service X']
+    H -- Outage --> N[Fallback to Service Y']
+
+    D --> O[Backup Database]
+    E --> P[Backup Database]
+
+    I --> Q[Backup Database]
+    J --> R[Backup Database]

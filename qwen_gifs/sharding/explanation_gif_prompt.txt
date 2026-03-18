@@ -1,0 +1,29 @@
+Topic Name:
+Sharding
+
+Animation Type:
+explanation
+
+Core Concept:
+Sharding is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- shard router
+- partition key / shard map
+- multiple shard databases
+
+Animation Flow:
+1. Start from input conditions and label all components for Sharding.
+2. Animate step-by-step interactions among shard router, partition key / shard map, and multiple shard databases.
+3. Highlight the core mechanism explicitly: Sharding is important because it directly affects system behavior under scale, failure, and real traffic variability.
+4. Conclude with expected output and why it helps in practice (Input: key-based request. Output: routed query to correct shard and merged result if needed.).
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must teach Sharding using exact mechanism terms: sharding, affects, because, behavior.
+- Do NOT collapse this into a generic pipeline that could fit another topic.

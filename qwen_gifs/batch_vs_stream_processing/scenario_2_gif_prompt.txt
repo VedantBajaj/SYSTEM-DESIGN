@@ -1,0 +1,29 @@
+Topic Name:
+Batch vs Stream Processing
+
+Animation Type:
+scenario_2
+
+Core Concept:
+Scenario focus: Scenario 2: A dependency outage impacts Batch vs Stream Processing flow during peak traffic.
+
+Visual Components:
+- batch control surface
+- processing processing path
+- stream outcome channel
+
+Animation Flow:
+1. Show the scenario trigger condition for Batch vs Stream Processing: Scenario 2: A dependency outage impacts Batch vs Stream Processing flow during peak traffic.
+2. Animate how processing processing path changes behavior under this condition.
+3. Visualize system reaction with explicit state change (before/after).
+4. End with the scenario-specific outcome and learning point for beginners.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- This scenario must be distinct from explanation and other scenarios for Batch vs Stream Processing.
+- Do NOT reuse the same state transition sequence used in another scenario file.

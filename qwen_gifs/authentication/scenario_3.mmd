@@ -1,0 +1,23 @@
+graph LR
+    User --> AuthAPI
+    AuthAPI -->|Validation| RedisCache
+    RedisCache -->|Hit| AuthAPI
+    AuthAPI -->|Miss| Database
+    Database -->|Result| AuthAPI
+    AuthAPI --> User
+
+    AuthAPI -- Failure --> FailoverAuthAPI
+    FailoverAuthAPI -->|Validation| FailoverRedisCache
+    FailoverRedisCache -->|Hit| FailoverAuthAPI
+    FailoverAuthAPI -->|Miss| FailoverDatabase
+    FailoverDatabase -->|Result| FailoverAuthAPI
+    FailoverAuthAPI --> User
+
+    AuthAPI -- High Traffic --> Queue
+    Queue --> AuthAPI
+    AuthAPI --> Database
+
+    AuthAPI -- Degradation --> DegradedAuthAPI
+    DegradedAuthAPI -->|Validation| RedisCache
+    RedisCache -->|Hit| DegradedAuthAPI
+    DegradedAuthAPI --> User

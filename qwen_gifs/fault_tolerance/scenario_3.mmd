@@ -1,0 +1,9 @@
+graph LR
+    A[User Request] --> B[Frontend Service]
+    B --> C[Backend Database]
+    C --> D{Database Availability}
+    D -- Available --> E[Return Data to User]
+    D -- Unavailable --> F[Failover Database]
+    F --> G[Return Data to User]
+    E --> H[User Satisfaction]
+    G --> H

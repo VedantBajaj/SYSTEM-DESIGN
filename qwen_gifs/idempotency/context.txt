@@ -1,0 +1,9 @@
+Topic: Idempotency
+
+Context:
+Idempotency is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Scenario Questions:
+1. Scenario 1: Idempotency design works in staging but fails at 8x production load.
+2. Scenario 2: A dependency outage impacts Idempotency flow during peak traffic.
+3. Scenario 3: Interviewer asks for a migration plan around Idempotency.

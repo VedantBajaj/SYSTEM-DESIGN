@@ -1,0 +1,154 @@
+{
+  "topic": "Caching",
+  "animation_type": "scenario_1",
+  "title": "Caching Design Fails at Scale",
+  "subtitle": "Understanding why caching works in staging but fails under high production load.",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "Client",
+      "type": "client",
+      "x": 0.12,
+      "y": 0.45
+    },
+    {
+      "id": "n2",
+      "label": "API Gateway",
+      "type": "gateway",
+      "x": 0.32,
+      "y": 0.45
+    },
+    {
+      "id": "n3",
+      "label": "Caching Layer",
+      "type": "cache",
+      "x": 0.52,
+      "y": 0.45
+    },
+    {
+      "id": "n4",
+      "label": "Backend Service",
+      "type": "service",
+      "x": 0.72,
+      "y": 0.45
+    }
+  ],
+  "edges": [
+    {
+      "from": "n1",
+      "to": "n2",
+      "label": "request"
+    },
+    {
+      "from": "n2",
+      "to": "n3",
+      "label": "cache hit/miss"
+    },
+    {
+      "from": "n3",
+      "to": "n4",
+      "label": "fetch data"
+    }
+  ],
+  "frames": [
+    {
+      "caption": "Client makes a request to the API Gateway.",
+      "active_nodes": [
+        "n1"
+      ],
+      "active_edges": []
+    },
+    {
+      "caption": "API Gateway forwards the request to the Caching Layer.",
+      "active_nodes": [
+        "n1",
+        "n2"
+      ],
+      "active_edges": [
+        "n1->n2"
+      ]
+    },
+    {
+      "caption": "Caching Layer checks if the data is already cached.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n3"
+      ]
+    },
+    {
+      "caption": "Cache miss: Caching Layer forwards the request to the Backend Service.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n3",
+        "n4"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n3",
+        "n3->n4"
+      ]
+    },
+    {
+      "caption": "Backend Service processes the request and returns data to Caching Layer.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n3",
+        "n4"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n3",
+        "n3->n4"
+      ]
+    },
+    {
+      "caption": "Caching Layer caches the data and returns it to API Gateway.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n3",
+        "n4"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n3",
+        "n3->n4"
+      ]
+    },
+    {
+      "caption": "API Gateway forwards the cached data to Client.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n3",
+        "n4"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n3",
+        "n3->n4"
+      ]
+    },
+    {
+      "caption": "Under high production load, the caching layer becomes a bottleneck.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n3",
+        "n4"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n3",
+        "n3->n4"
+      ]
+    }
+  ]
+}

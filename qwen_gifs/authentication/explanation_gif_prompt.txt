@@ -1,0 +1,29 @@
+Topic Name:
+Authentication
+
+Animation Type:
+explanation
+
+Core Concept:
+Authentication is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- user credentials or token
+- identity provider
+- protected service endpoint
+
+Animation Flow:
+1. Start from input conditions and label all components for Authentication.
+2. Animate step-by-step interactions among user credentials or token, identity provider, and protected service endpoint.
+3. Highlight the core mechanism explicitly: Authentication is important because it directly affects system behavior under scale, failure, and real traffic variability.
+4. Conclude with expected output and why it helps in practice (Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.).
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must teach Authentication using exact mechanism terms: authentication, affects, because, behavior.
+- Do NOT collapse this into a generic pipeline that could fit another topic.

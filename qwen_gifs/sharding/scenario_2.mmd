@@ -1,0 +1,11 @@
+graph LR
+    A[User Request] --> B[Web Server]
+    B --> C[Database Shards]
+    C --> D[Shard 1]
+    C --> E[Shard 2]
+    C --> F[Shard 3]
+    D --> G[Data Processing]
+    E --> G
+    F --> G
+    G --> H[Result]
+    H --> B

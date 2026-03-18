@@ -1,0 +1,8 @@
+graph LR
+    A[Staging Environment] --> B{Load Test}
+    B -- Success --> C[HTTP Design]
+    B -- Failure --> D[gRPC Design]
+
+    E[Production Environment] --> F{Traffic Increase}
+    F -- 8x Load --> G[HTTP Design Fails]
+    G --> H[Migrate to gRPC]

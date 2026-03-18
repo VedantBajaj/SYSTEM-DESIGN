@@ -1,0 +1,107 @@
+{
+  "topic": "Circuit Breaker",
+  "animation_type": "scenario_3",
+  "title": "Migrating to a New Circuit Breaker Implementation",
+  "subtitle": "A step-by-step guide to ensure smooth migration and minimal downtime.",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "Client",
+      "type": "client",
+      "x": 0.12,
+      "y": 0.45
+    },
+    {
+      "id": "n2",
+      "label": "API Gateway",
+      "type": "gateway",
+      "x": 0.32,
+      "y": 0.45
+    },
+    {
+      "id": "n3",
+      "label": "Old Circuit Breaker",
+      "type": "circuit_breaker",
+      "x": 0.52,
+      "y": 0.45
+    },
+    {
+      "id": "n4",
+      "label": "New Circuit Breaker",
+      "type": "circuit_breaker",
+      "x": 0.72,
+      "y": 0.45
+    }
+  ],
+  "edges": [
+    {
+      "from": "n1",
+      "to": "n2",
+      "label": "request"
+    },
+    {
+      "from": "n2",
+      "to": "n3",
+      "label": "request"
+    },
+    {
+      "from": "n2",
+      "to": "n4",
+      "label": "request"
+    }
+  ],
+  "frames": [
+    {
+      "caption": "Initial setup with the old Circuit Breaker.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n3"
+      ]
+    },
+    {
+      "caption": "New Circuit Breaker is added to the system.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n3",
+        "n4"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n3",
+        "n2->n4"
+      ]
+    },
+    {
+      "caption": "Traffic is gradually shifted from the old Circuit Breaker to the new one.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n3",
+        "n4"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n3",
+        "n2->n4"
+      ]
+    },
+    {
+      "caption": "Once the traffic is fully redirected, the old Circuit Breaker can be decommissioned.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n4"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n4"
+      ]
+    }
+  ]
+}

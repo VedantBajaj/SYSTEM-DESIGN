@@ -1,0 +1,8 @@
+graph LR;
+    A[User Request] --> B[Application];
+    B --> C[Dependency Service];
+    C -->|Failure| D[Retry Logic];
+    D --> E[Backoff Timer];
+    E --> F[Retry Attempt];
+    F --> C;
+    C -->|Success| G[Response to User];

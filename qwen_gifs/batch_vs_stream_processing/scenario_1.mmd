@@ -1,0 +1,8 @@
+graph LR
+    A[Batch Processing] --> B[Staging Environment]
+    C[Stream Processing] --> D[Production Environment]
+
+    E[Dependency Outage] --> F[Batch Processing]
+    G[Peak Traffic] --> H[Batch Processing]
+
+    I[Migrate to Stream Processing] --> J[Optimize for Scale]

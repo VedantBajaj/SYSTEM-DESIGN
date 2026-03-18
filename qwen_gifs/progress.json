@@ -1,0 +1,1505 @@
+{
+  "items": [
+    {
+      "topic_folder": "acid_vs_base",
+      "animation_type": "frontpage",
+      "status": "failed",
+      "error": "Storyboard generation failed for ACID vs BASE / frontpage: HTTPConnectionPool(host='127.0.0.1', port=1234): Read timed out. (read timeout=180)"
+    },
+    {
+      "topic_folder": "acid_vs_base",
+      "animation_type": "explanation",
+      "status": "done"
+    },
+    {
+      "topic_folder": "acid_vs_base",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "acid_vs_base",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "acid_vs_base",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "api_gateway",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "api_gateway",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "api_gateway",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "api_gateway",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "api_gateway",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "authentication",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "authentication",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "authentication",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "authentication",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "authentication",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "authorization",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "authorization",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "authorization",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "authorization",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "authorization",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "autoscaling",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "autoscaling",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "autoscaling",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "autoscaling",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "autoscaling",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "backpressure",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "backpressure",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "backpressure",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "backpressure",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "backpressure",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "batch_vs_stream_processing",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "batch_vs_stream_processing",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "batch_vs_stream_processing",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "batch_vs_stream_processing",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "batch_vs_stream_processing",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "cache_invalidation",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "cache_invalidation",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "cache_invalidation",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "cache_invalidation",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "cache_invalidation",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "caching",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "caching",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "caching",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "caching",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "caching",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "cap_theorem",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "cap_theorem",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "cap_theorem",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "cap_theorem",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "cap_theorem",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "cdn",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "cdn",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "cdn",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "cdn",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "cdn",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "chat_system_design",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "chat_system_design",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "chat_system_design",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "chat_system_design",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "chat_system_design",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "circuit_breaker",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "circuit_breaker",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "circuit_breaker",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "circuit_breaker",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "circuit_breaker",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "consensus_raftpaxos",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "consensus_raftpaxos",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "consensus_raftpaxos",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "consensus_raftpaxos",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "consensus_raftpaxos",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "consistent_hashing",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "consistent_hashing",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "consistent_hashing",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "consistent_hashing",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "consistent_hashing",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "data_lake_vs_data_warehouse",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "data_lake_vs_data_warehouse",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "data_lake_vs_data_warehouse",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "data_lake_vs_data_warehouse",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "data_lake_vs_data_warehouse",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "data_partitioning",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "data_partitioning",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "data_partitioning",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "data_partitioning",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "data_partitioning",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "database_indexing",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "database_indexing",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "database_indexing",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "database_indexing",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "database_indexing",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "disaster_recovery",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "disaster_recovery",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "disaster_recovery",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "disaster_recovery",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "disaster_recovery",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "distributed_locking",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "distributed_locking",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "distributed_locking",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "distributed_locking",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "distributed_locking",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "dns",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "dns",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "dns",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "dns",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "dns",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "etl_vs_elt",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "etl_vs_elt",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "etl_vs_elt",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "etl_vs_elt",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "etl_vs_elt",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "event_driven_architecture",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "event_driven_architecture",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "event_driven_architecture",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "event_driven_architecture",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "event_driven_architecture",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "fault_tolerance",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "fault_tolerance",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "fault_tolerance",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "fault_tolerance",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "fault_tolerance",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "file_storage_systems",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "file_storage_systems",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "file_storage_systems",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "file_storage_systems",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "file_storage_systems",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "high_availability",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "high_availability",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "high_availability",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "high_availability",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "high_availability",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "hot_keys_and_skew",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "hot_keys_and_skew",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "hot_keys_and_skew",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "hot_keys_and_skew",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "hot_keys_and_skew",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "http_vs_grpc",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "http_vs_grpc",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "http_vs_grpc",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "http_vs_grpc",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "http_vs_grpc",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "idempotency",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "idempotency",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "idempotency",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "idempotency",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "idempotency",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "leader_election",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "leader_election",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "leader_election",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "leader_election",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "leader_election",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "load_balancing",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "load_balancing",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "load_balancing",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "load_balancing",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "load_balancing",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "logging",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "logging",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "logging",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "logging",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "logging",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "long_polling",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "long_polling",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "long_polling",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "long_polling",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "long_polling",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "message_queues",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "message_queues",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "message_queues",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "message_queues",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "message_queues",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "microservices",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "microservices",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "microservices",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "microservices",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "microservices",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "monitoring_and_alerting",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "monitoring_and_alerting",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "monitoring_and_alerting",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "monitoring_and_alerting",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "monitoring_and_alerting",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "monolith_vs_microservices",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "monolith_vs_microservices",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "monolith_vs_microservices",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "monolith_vs_microservices",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "monolith_vs_microservices",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "multi_tenancy",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "multi_tenancy",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "multi_tenancy",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "multi_tenancy",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "multi_tenancy",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "news_feed_design",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "news_feed_design",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "news_feed_design",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "news_feed_design",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "news_feed_design",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "notification_systems",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "notification_systems",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "notification_systems",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "notification_systems",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "notification_systems",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "object_storage",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "object_storage",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "object_storage",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "object_storage",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "object_storage",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "observability",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "observability",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "observability",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "observability",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "observability",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "pub_sub",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "pub_sub",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "pub_sub",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "pub_sub",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "pub_sub",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "rate_limiting",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "rate_limiting",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "rate_limiting",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "rate_limiting",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "rate_limiting",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "readwrite_patterns",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "readwrite_patterns",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "readwrite_patterns",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "readwrite_patterns",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "readwrite_patterns",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "recommendation_systems",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "recommendation_systems",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "recommendation_systems",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "recommendation_systems",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "recommendation_systems",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "replication",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "replication",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "replication",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "replication",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "replication",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "retries_and_backoff",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "retries_and_backoff",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "retries_and_backoff",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "retries_and_backoff",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "retries_and_backoff",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "reverse_proxy",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "reverse_proxy",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "reverse_proxy",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "reverse_proxy",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "reverse_proxy",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "schema_migration",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "schema_migration",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "schema_migration",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "schema_migration",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "schema_migration",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "search_systems",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "search_systems",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "search_systems",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "search_systems",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "search_systems",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "service_discovery",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "service_discovery",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "service_discovery",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "service_discovery",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "service_discovery",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "sharding",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "sharding",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "sharding",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "sharding",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "sharding",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "sla_slo_sli",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "sla_slo_sli",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "sla_slo_sli",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "sla_slo_sli",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "sla_slo_sli",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "sql_vs_nosql",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "sql_vs_nosql",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "sql_vs_nosql",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "sql_vs_nosql",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "sql_vs_nosql",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "streaming_systems",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "streaming_systems",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "streaming_systems",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "streaming_systems",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "streaming_systems",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "time_series_databases",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "time_series_databases",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "time_series_databases",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "time_series_databases",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "time_series_databases",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "tracing",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "tracing",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "tracing",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "tracing",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "tracing",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "url_shortener_design",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "url_shortener_design",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "url_shortener_design",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "url_shortener_design",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "url_shortener_design",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "websockets",
+      "animation_type": "frontpage",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "websockets",
+      "animation_type": "explanation",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "websockets",
+      "animation_type": "scenario_1",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "websockets",
+      "animation_type": "scenario_2",
+      "status": "pending"
+    },
+    {
+      "topic_folder": "websockets",
+      "animation_type": "scenario_3",
+      "status": "pending"
+    }
+  ]
+}

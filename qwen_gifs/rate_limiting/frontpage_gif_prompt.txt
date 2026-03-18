@@ -1,0 +1,29 @@
+Topic Name:
+Rate Limiting
+
+Animation Type:
+frontpage
+
+Core Concept:
+Rate Limiting is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- incoming request stream
+- token-bucket or counter store
+- allow / throttle / reject path
+
+Animation Flow:
+1. Open with the topic title 'Rate Limiting' and a single-screen visual metaphor tied to limiting.
+2. Animate incoming request stream feeding into token-bucket or counter store to establish the main idea quickly.
+3. Show one clear transformation that reflects: Input: request stream. Output: allowed requests pass, excess requests throttled or rejected.
+4. End with a concise takeaway banner using keywords: limiting, rate, affects.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must show request counting window or token bucket depletion and explicit block path.
+- Do NOT show generic queue buffering as the main control mechanism.

@@ -1,0 +1,12 @@
+graph LR
+    A[Batch Processing] --> B[Fixed batch size]
+    C[Stream Processing] --> D[Continuous flow]
+
+    B --> E[Processing at fixed intervals]
+    C --> F[Processing as data arrives]
+
+    E --> G[Latency: High]
+    F --> H[Latency: Low]
+
+    G --> I[Resource utilization: Peaks and troughs]
+    H --> J[Resource utilization: Steady state]

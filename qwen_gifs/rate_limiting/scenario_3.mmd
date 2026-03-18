@@ -1,0 +1,9 @@
+graph LR
+    A[Rate Limiting Service] --> B[Dependency]
+    C[User Request] --> D{Rate Limit Check}
+    D -- Allowed --> E[Process Request]
+    D -- Denied --> F[Return Error]
+    B -- Outage --> G[Failover Rate Limiting Service]
+    G --> D
+    D -- Allowed --> H[Process Request (Fallback)]
+    D -- Denied --> I[Return Error]

@@ -1,0 +1,7 @@
+graph LR
+    A[Staging Environment] --> B[Microservices Architecture]
+    C[Production Environment] --> D{Load}
+    D -->|8x| E[Failure]
+    F[Dependency Outage] --> G[Bottleneck]
+    H[Monitoring Tools] --> I[Alerts]
+    J[DevOps Team] --> K[Optimization]

@@ -1,0 +1,9 @@
+graph LR
+    A[User] --> B[Load Balancer]
+    B --> C{Object Storage}
+    C --> D[Storage Nodes]
+    D --> E[Database]
+    E --> F[Cache]
+    F --> G[Frontend]
+    G --> H[Analytics]
+    C -- Performance Bottleneck --> I[Scale Out Solution]

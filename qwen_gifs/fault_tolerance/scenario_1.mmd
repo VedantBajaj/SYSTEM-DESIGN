@@ -1,0 +1,9 @@
+graph LR
+    A[Staging Environment] --> B{Fault Tolerance Design}
+    C[Production Environment] --> D{8x Load}
+    E[Dependency Outage]
+    F[Fault Tolerance Flow]
+
+    B -- Works --> A
+    D -- Fails --> C
+    E -- Impacts --> F

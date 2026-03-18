@@ -1,0 +1,11 @@
+graph LR
+    A[User Request] --> B[Web Server]
+    B --> C[Dependency Service]
+    C --> D[Database]
+
+    subgraph Bottleneck
+        C --> E[Outage]
+    end
+
+    D --> F[Application Logic]
+    F --> G[Response to User]

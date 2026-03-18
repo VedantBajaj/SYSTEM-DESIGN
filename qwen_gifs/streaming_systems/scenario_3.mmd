@@ -1,0 +1,9 @@
+graph LR
+    A[Streaming System] --> B[Dependency Service]
+    C[Failover System] --> D[Fallback Resource]
+    A --> C
+    B -- Failure at 8x Load --> E[Alert]
+    E --> F[Switch to C]
+    C --> G[Recovery]
+    D --> H[Backup]
+    A --> H

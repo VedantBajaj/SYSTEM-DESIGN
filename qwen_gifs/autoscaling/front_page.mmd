@@ -1,0 +1,7 @@
+graph LR
+    A[Autoscaler] --> B[Load Balancer]
+    B --> C[Application Servers]
+    C --> D[Database]
+    A --> E[Metric Collector]
+    E --> F[Scaling Rules]
+    F --> A

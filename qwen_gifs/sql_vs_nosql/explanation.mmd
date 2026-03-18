@@ -1,0 +1,9 @@
+graph LR
+    A[SQL] --> B{Performance}
+    C[NoSQL] --> D{Performance}
+    B --> E[Good]
+    D --> F[Better at Scale]
+    E --> G[Not Suitable for High Load]
+    F --> H[Suitable for High Load]
+    G --> I[Dependency on RDBMS]
+    H --> J[Decoupled Data Storage]

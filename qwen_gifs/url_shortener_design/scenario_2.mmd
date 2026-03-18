@@ -1,0 +1,13 @@
+graph LR
+    A[User] --> B[Load Balancer]
+    B --> C[Frontend Server 1]
+    B --> D[Frontend Server 2]
+    C --> E[Database]
+    D --> E
+    E --> F[Caching Layer]
+    C --> G[Backend Service 1]
+    D --> G
+    G --> H[External API]
+    F --> I[Cache Miss]
+    I --> J[Backend Service 2]
+    J --> H

@@ -1,0 +1,11 @@
+graph LR
+    A[Staging Environment] --> B[WebSockets Server]
+    C[Production Load x8] --> D[WebSockets Server]
+    E[Database] --> B
+    F[Database] --> D
+    G[Network Latency] --> D
+    H[Resource Limits] --> B
+    I[Resource Limits] --> D
+    J[Migrating to a scalable solution] --> K[Load Balancer]
+    L[Scalable WebSockets Server Cluster] --> K
+    M[Kubernetes] --> L

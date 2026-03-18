@@ -1,0 +1,16 @@
+graph LR;
+    A[ETL Process] --> B[Data Ingestion]
+    B --> C[Transformation]
+    C --> D[Storage]
+    D --> E[Real-time Queries]
+    E --> F[User Interface]
+
+    G[Dependency Outage] --> H[Data Ingestion]
+    H --> I[Transformation]
+    I --> J[Storage]
+    J --> K[Real-time Queries]
+    K --> L[User Interface]
+
+    B -- Scale Needed --> M[Sharding]
+    C -- Scale Needed --> N[Distributed Processing]
+    D -- Scale Needed --> O[Replication]

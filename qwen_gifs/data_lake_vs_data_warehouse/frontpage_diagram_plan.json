@@ -1,0 +1,96 @@
+{
+  "topic": "Data Lake vs Data Warehouse",
+  "animation_type": "frontpage",
+  "title": "Data Lake vs Data Warehouse: Core Architecture",
+  "subtitle": "Understanding the differences under scale, failure, and real traffic variability.",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "Client",
+      "type": "client",
+      "x": 0.12,
+      "y": 0.45
+    },
+    {
+      "id": "n2",
+      "label": "API Gateway",
+      "type": "gateway",
+      "x": 0.32,
+      "y": 0.45
+    },
+    {
+      "id": "n3",
+      "label": "Data Lake",
+      "type": "storage",
+      "x": 0.62,
+      "y": 0.45
+    },
+    {
+      "id": "n4",
+      "label": "Data Warehouse",
+      "type": "storage",
+      "x": 0.82,
+      "y": 0.45
+    }
+  ],
+  "edges": [
+    {
+      "from": "n1",
+      "to": "n2",
+      "label": "request"
+    },
+    {
+      "from": "n2",
+      "to": "n3",
+      "label": "data ingestion"
+    },
+    {
+      "from": "n2",
+      "to": "n4",
+      "label": "query processing"
+    }
+  ],
+  "frames": [
+    {
+      "caption": "Client sends a request to the API Gateway.",
+      "active_nodes": [
+        "n1"
+      ],
+      "active_edges": []
+    },
+    {
+      "caption": "API Gateway receives the request and forwards it to both Data Lake and Data Warehouse.",
+      "active_nodes": [
+        "n1",
+        "n2"
+      ],
+      "active_edges": [
+        "n1->n2"
+      ]
+    },
+    {
+      "caption": "Data Lake stores raw, unstructured data.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n3"
+      ]
+    },
+    {
+      "caption": "Data Warehouse organizes and analyzes structured data for reporting and analytics.",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n4"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n4"
+      ]
+    }
+  ]
+}

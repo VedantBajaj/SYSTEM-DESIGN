@@ -1,0 +1,10 @@
+{
+  "id": "hot-keys-and-skew",
+  "title": "Hot Keys and Skew",
+  "context": "Hot Keys and Skew is important because it directly affects system behavior under scale, failure, and real traffic variability.",
+  "scenario_questions": [
+    "Scenario 1: Hot Keys and Skew design works in staging but fails at 8x production load.",
+    "Scenario 2: A dependency outage impacts Hot Keys and Skew flow during peak traffic.",
+    "Scenario 3: Interviewer asks for a migration plan around Hot Keys and Skew."
+  ]
+}

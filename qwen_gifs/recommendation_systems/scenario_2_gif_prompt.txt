@@ -1,0 +1,29 @@
+Topic Name:
+Recommendation Systems
+
+Animation Type:
+scenario_2
+
+Core Concept:
+Scenario focus: Scenario 2: A dependency outage impacts Recommendation Systems flow during peak traffic.
+
+Visual Components:
+- recommendation control surface
+- systems processing path
+- affects outcome channel
+
+Animation Flow:
+1. Show the scenario trigger condition for Recommendation Systems: Scenario 2: A dependency outage impacts Recommendation Systems flow during peak traffic.
+2. Animate how systems processing path changes behavior under this condition.
+3. Visualize system reaction with explicit state change (before/after).
+4. End with the scenario-specific outcome and learning point for beginners.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- This scenario must be distinct from explanation and other scenarios for Recommendation Systems.
+- Do NOT reuse the same state transition sequence used in another scenario file.

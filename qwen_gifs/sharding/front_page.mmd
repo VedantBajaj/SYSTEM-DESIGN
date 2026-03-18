@@ -1,0 +1,10 @@
+graph LR
+    A[Database] --> B[Shard 1]
+    A --> C[Shard 2]
+    A --> D[Shard 3]
+    B --> E[Replica 1]
+    B --> F[Replica 2]
+    C --> G[Replica 1]
+    C --> H[Replica 2]
+    D --> I[Replica 1]
+    D --> J[Replica 2]

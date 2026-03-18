@@ -1,0 +1,36 @@
+graph LR
+    A[Application] --> B[Caching Layer]
+    B --> C[Primary Cache (Redis)]
+    C --> D[Secondary Cache (Memcached)]
+    B --> E[Dependency Service]
+
+    D --> F[Data Source]
+    E --> G[Backup Dependency Service]
+
+    C --> H{Cache Hit?}
+    H -- Yes --> I[Return Data]
+    H -- No --> J[Fetch from Primary Cache]
+    J --> K{Primary Cache Hit?}
+    K -- Yes --> L[Return Data]
+    K -- No --> M[Fetch from Secondary Cache]
+    M --> N{Secondary Cache Hit?}
+    N -- Yes --> O[Return Data]
+    N -- No --> P[Fetch from Data Source]
+
+    F --> Q{Data Available?}
+    Q -- Yes --> R[Return Data]
+    Q -- No --> S[Failover to Backup Dependency Service]
+    S --> T[Fetch Data from Backup Dependency Service]
+    T --> U[Return Data]
+
+    G --> V{Backup Data Available?}
+    V -- Yes --> W[Return Data]
+    V -- No --> X[Failover to Primary Cache]
+    X --> Y[Fetch Data from Primary Cache]
+    Y --> Z[Return Data]
+
+    I --> AA[Response]
+    O --> AA
+    U --> AA
+    W --> AA
+    Z --> AA

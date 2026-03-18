@@ -1,0 +1,10 @@
+graph LR
+    A[Application] --> B[Backpressure System]
+    B --> C[Dependency Service]
+    C --> D[Data Processing]
+    
+    C -- Failure at peak traffic --> E[Failover to Backup Service]
+    E --> D
+    
+    F[Monitoring System] --> G[Alerts on Failure]
+    G --> H[Manual Intervention or Automated Recovery]

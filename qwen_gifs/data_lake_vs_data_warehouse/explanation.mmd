@@ -1,0 +1,8 @@
+graph LR
+    A[Data Lake] --> B[Staging]
+    C[Data Warehouse] --> D[Staging]
+    B --> E[8x Production Load]
+    D --> F[Peak Traffic]
+    E --> G[Failure]
+    F --> H[Impact]
+    G --> I[Migration Plan]

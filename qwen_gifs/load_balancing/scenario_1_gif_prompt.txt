@@ -1,0 +1,29 @@
+Topic Name:
+Load Balancing
+
+Animation Type:
+scenario_1
+
+Core Concept:
+Scenario focus: Scenario 1: Load Balancing design works in staging but fails at 8x production load.
+
+Visual Components:
+- client traffic sources
+- load balancer policy engine
+- multiple backend servers
+
+Animation Flow:
+1. Show the scenario trigger condition for Load Balancing: Scenario 1: Load Balancing design works in staging but fails at 8x production load.
+2. Animate how load balancer policy engine changes behavior under this condition.
+3. Visualize system reaction with explicit state change (before/after).
+4. End with the scenario-specific outcome and learning point for beginners.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- This scenario must be distinct from explanation and other scenarios for Load Balancing.
+- Do NOT reuse the same state transition sequence used in another scenario file.

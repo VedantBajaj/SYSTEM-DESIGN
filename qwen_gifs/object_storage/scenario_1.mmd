@@ -1,0 +1,7 @@
+graph LR
+    A[Staging Environment] --> B[Object Storage]
+    C[Production Load] --> D[Object Storage]
+    B --> E{Performance}
+    D --> F{Failure}
+    E --> G[Optimized Design]
+    F --> H[Migrate to New Storage]

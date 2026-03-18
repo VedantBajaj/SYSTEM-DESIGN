@@ -1,0 +1,10 @@
+graph LR
+    A[Authorization Service] --> B[Database]
+    C[User Request] --> D{Authentication}
+    D -- Success --> E[Access Granted]
+    D -- Failure --> F[Failover to Backup DB]
+    F --> G[Access Granted]
+    B -- Outage --> H[Backup DB Active]
+    I[External Dependency] --> J[Request]
+    J -- Failure --> K[Fallback Mechanism]
+    K --> L[Alternate Service Response]

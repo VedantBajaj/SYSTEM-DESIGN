@@ -1,0 +1,111 @@
+{
+  "topic": "Autoscaling",
+  "animation_type": "scenario_1",
+  "title": "Autoscaling",
+  "subtitle": "Scenario 1",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "Clients",
+      "type": "client",
+      "x": 0.12,
+      "y": 0.45
+    },
+    {
+      "id": "n2",
+      "label": "Service Layer",
+      "type": "service",
+      "x": 0.35,
+      "y": 0.45
+    },
+    {
+      "id": "n3",
+      "label": "Cache",
+      "type": "cache",
+      "x": 0.58,
+      "y": 0.28
+    },
+    {
+      "id": "n4",
+      "label": "Database",
+      "type": "database",
+      "x": 0.58,
+      "y": 0.62
+    },
+    {
+      "id": "n5",
+      "label": "Replicas",
+      "type": "replica",
+      "x": 0.82,
+      "y": 0.62
+    }
+  ],
+  "edges": [
+    {
+      "from": "n1",
+      "to": "n2",
+      "label": "request"
+    },
+    {
+      "from": "n2",
+      "to": "n3",
+      "label": "lookup"
+    },
+    {
+      "from": "n2",
+      "to": "n4",
+      "label": "query"
+    },
+    {
+      "from": "n4",
+      "to": "n5",
+      "label": "replicate"
+    }
+  ],
+  "frames": [
+    {
+      "caption": "Autoscaling: request enters the system",
+      "active_nodes": [
+        "n1",
+        "n2"
+      ],
+      "active_edges": [
+        "n1->n2"
+      ]
+    },
+    {
+      "caption": "service checks fast path and storage path",
+      "active_nodes": [
+        "n2",
+        "n3",
+        "n4"
+      ],
+      "active_edges": [
+        "n2->n3",
+        "n2->n4"
+      ]
+    },
+    {
+      "caption": "state is stored and propagated",
+      "active_nodes": [
+        "n4",
+        "n5"
+      ],
+      "active_edges": [
+        "n4->n5"
+      ]
+    },
+    {
+      "caption": "topic-specific system behavior under load or failure",
+      "active_nodes": [
+        "n1",
+        "n2",
+        "n4"
+      ],
+      "active_edges": [
+        "n1->n2",
+        "n2->n4"
+      ]
+    }
+  ]
+}

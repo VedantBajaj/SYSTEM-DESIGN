@@ -1,0 +1,10 @@
+graph LR
+    A[Application] --> B[Tenant 1]
+    A --> C[Tenant 2]
+    A --> D[Tenant 3]
+    B --> E[Database]
+    C --> E
+    D --> E
+    E --> F[Dependency Service]
+
+    style F fill:#ff6347,stroke:#333,stroke-width:4px

@@ -1,0 +1,7 @@
+graph LR
+    A[Client] --> B[Leader Election Service]
+    B --> C{Is Leader?}
+    C -- Yes --> D[Handle Request]
+    C -- No --> E[Wait for Leadership Change]
+    D --> F[Response to Client]
+    E --> F

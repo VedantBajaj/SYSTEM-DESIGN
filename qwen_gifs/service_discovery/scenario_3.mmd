@@ -1,0 +1,9 @@
+graph LR
+    A[Service Discovery] --> B[Primary Service]
+    A --> C[Fallback Service]
+    B --> D[Client Request]
+    D --> E[Response]
+    C --> F[Client Request]
+    F --> G[Response]
+    D -- Failure --> H[Failover to Fallback Service]
+    G -- Success --> I[Recovery]

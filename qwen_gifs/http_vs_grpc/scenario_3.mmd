@@ -1,0 +1,7 @@
+graph LR
+    A[Client] --> B{HTTP/gRPC}
+    B -- Success --> C[Service]
+    B -- Failure --> D[Fallback Service]
+    D --> E[Recovery Mechanism]
+    E --> F[Service Up]
+    F --> G[Client]

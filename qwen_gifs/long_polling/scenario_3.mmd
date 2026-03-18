@@ -1,0 +1,8 @@
+graph LR
+    A[Long Polling Service] --> B[Client Request]
+    B --> C{Dependency Available?}
+    C -- Yes --> D[Process Data]
+    C -- No --> E[Fallback Mechanism]
+    E --> F[Notify Client]
+    D --> G[Return Data]
+    F --> G

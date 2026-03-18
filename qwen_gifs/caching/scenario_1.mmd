@@ -1,0 +1,10 @@
+graph LR
+    A[Staging Environment] --> B[Caching Layer]
+    C[Production Environment] --> D[Caching Layer]
+
+    E[User Request] --> F[Application Server]
+    F --> G[Caching Layer]
+    G --> H[Database]
+
+    I[8x Production Load] --> J[Caching Layer]
+    J --> K[Database]

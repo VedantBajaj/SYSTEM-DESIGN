@@ -1,0 +1,9 @@
+graph LR;
+    A[Service Discovery] --> B[Client];
+    C[Registry] --> A;
+    D[Load Balancer] --> C;
+    E[Backend Service 1] --> D;
+    F[Backend Service 2] --> D;
+    G[Backend Service 3] --> D;
+    H[High Traffic] --> D;
+    I[Bottleneck] --> D;

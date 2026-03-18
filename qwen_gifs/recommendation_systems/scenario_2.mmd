@@ -1,0 +1,8 @@
+graph LR
+    A[User] --> B[Frontend]
+    B --> C[Recommendation Engine]
+    C --> D[Database]
+    D --> E[Bottleneck: Slow Query]
+    E --> F[Cache Miss]
+    F --> G[Slow Response Time]
+    G --> H[User Experience Degradation]

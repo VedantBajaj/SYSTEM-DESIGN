@@ -1,0 +1,8 @@
+graph LR
+    A[Microservices] --> B[Service A]
+    A --> C[Service B]
+    B --> D[Database]
+    C --> E[External API]
+
+    D -- Failure at 8x load --> F[Failover to Backup DB]
+    E -- Outage --> G[Fallback to Cached Data]

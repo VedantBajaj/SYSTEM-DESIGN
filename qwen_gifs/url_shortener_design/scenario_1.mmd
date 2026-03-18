@@ -1,0 +1,9 @@
+graph LR
+    A[Staging Environment] --> B[URL Shortener Service]
+    C[Production Environment] --> D[URL Shortener Service]
+
+    E[Dependency Outage] --> F[Database]
+    G[User Request] --> H[B]
+    I[User Request] --> J[D]
+    K[Short URL Redirect] --> L[B]
+    M[Short URL Redirect] --> N[J]

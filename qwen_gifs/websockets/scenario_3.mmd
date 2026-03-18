@@ -1,0 +1,5 @@
+graph LR;
+    A[WebSockets Server] -->|Failure| B[Backup WebSockets Server];
+    C[Client] --> D{Connection};
+    D -- "Success" --> A;
+    D -- "Fail" --> B;

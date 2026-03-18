@@ -1,0 +1,8 @@
+graph LR
+    A[Object Storage] --> B[Data Blocks]
+    B --> C[Metadata Index]
+    C --> D[Client Requests]
+    D --> E[Retrieve Data Block]
+    E --> F[Return Data to Client]
+    F --> G[Store New Data Block]
+    G --> H[Update Metadata Index]

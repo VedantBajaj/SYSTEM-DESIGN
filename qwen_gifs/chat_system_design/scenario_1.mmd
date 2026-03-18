@@ -1,0 +1,8 @@
+graph LR
+    A[Chat System Design] --> B[Staging Environment]
+    A --> C[Production Environment]
+    B --> D[Works Fine]
+    C --> E[Fails at 8x Load]
+    F[Load Balancer] --> G[Scaling Out]
+    H[Database] --> I[Replication]
+    J[Caching] --> K[Invalidate Cache]

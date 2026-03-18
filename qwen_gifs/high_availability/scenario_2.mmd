@@ -1,0 +1,12 @@
+graph LR
+    A[User Request] --> B[Web Server]
+    B --> C[Database]
+    C --> D[Dependency Service]
+
+    subgraph Bottleneck
+        D[Dependency Service]
+    end
+
+    E[High Traffic] --> F[Queue System]
+    F --> G[Worker Nodes]
+    G --> H[Processed Data]

@@ -1,0 +1,7 @@
+graph LR
+    A[Staging Environment] --> B{Load Test}
+    B -- Pass --> C[Deployment]
+    C --> D[Production Environment]
+    D --> E{User Traffic}
+    E -- Increase --> F[Streaming Systems Failure]
+    F --> G[Migrate to New Architecture]

@@ -1,0 +1,8 @@
+graph LR
+    A[Recommendation System] --> B[User Request]
+    B --> C{Service Available?}
+    C -- Yes --> D[Process Request]
+    D --> E[Return Result]
+    C -- No --> F[Fallback Mechanism]
+    F --> G[Alternative Service]
+    G --> E

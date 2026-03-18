@@ -1,0 +1,16 @@
+graph LR
+    A[User Request] --> B[Frontend]
+    B --> C[API Gateway]
+    C --> D[Service A]
+    D --> E[Database]
+
+    subgraph Scaling Solution
+        F[Load Balancer] --> C
+        G[Caching Layer] --> C
+    end
+
+    C --> H[Dependency Service]
+    H --> I[Backup Dependency Service]
+
+    style F fill:#bada55,stroke:#333,stroke-width:4px
+    style G fill:#bada55,stroke:#333,stroke-width:4px

@@ -1,0 +1,9 @@
+Topic: Data Lake vs Data Warehouse
+
+Context:
+Data Lake vs Data Warehouse is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Scenario Questions:
+1. Scenario 1: Data Lake vs Data Warehouse design works in staging but fails at 8x production load.
+2. Scenario 2: A dependency outage impacts Data Lake vs Data Warehouse flow during peak traffic.
+3. Scenario 3: Interviewer asks for a migration plan around Data Lake vs Data Warehouse.

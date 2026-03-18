@@ -1,0 +1,29 @@
+Topic Name:
+Read/Write Patterns
+
+Animation Type:
+scenario_1
+
+Core Concept:
+Scenario focus: Scenario 1: Read/Write Patterns design works in staging but fails at 8x production load.
+
+Visual Components:
+- patterns control surface
+- read processing path
+- write outcome channel
+
+Animation Flow:
+1. Show the scenario trigger condition for Read/Write Patterns: Scenario 1: Read/Write Patterns design works in staging but fails at 8x production load.
+2. Animate how read processing path changes behavior under this condition.
+3. Visualize system reaction with explicit state change (before/after).
+4. End with the scenario-specific outcome and learning point for beginners.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- This scenario must be distinct from explanation and other scenarios for Read/Write Patterns.
+- Do NOT reuse the same state transition sequence used in another scenario file.

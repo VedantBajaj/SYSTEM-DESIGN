@@ -1,0 +1,10 @@
+{
+  "id": "sla-slo-sli",
+  "title": "SLA SLO SLI",
+  "context": "SLA SLO SLI is important because it directly affects system behavior under scale, failure, and real traffic variability.",
+  "scenario_questions": [
+    "Scenario 1: SLA SLO SLI design works in staging but fails at 8x production load.",
+    "Scenario 2: A dependency outage impacts SLA SLO SLI flow during peak traffic.",
+    "Scenario 3: Interviewer asks for a migration plan around SLA SLO SLI."
+  ]
+}

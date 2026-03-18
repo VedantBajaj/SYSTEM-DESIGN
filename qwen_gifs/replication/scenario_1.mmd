@@ -1,0 +1,5 @@
+graph LR
+    A[Staging Environment] --> B{Replication Design}
+    B -- Works --> C[8x Production Load]
+    D[Dependency Outage] --> E{Replication Flow}
+    E -- Fails --> G[Degraded Performance]

@@ -1,0 +1,8 @@
+graph LR
+    A[Consensus (Raft/Paxos)] --> B[Staging Environment]
+    B --> C{Performance Test}
+    C -- Pass --> D[Production Load]
+    C -- Fail --> E[Bottleneck Identified]
+    E --> F[Scale Out Solution]
+    F --> G[Load Balancer]
+    G --> H[Additional Nodes]

@@ -1,0 +1,10 @@
+graph LR
+    A[Application] --> B[Logging Service]
+    B --> C[Log Storage]
+
+    C1[Cold Storage] --> C
+    C2[Warm Storage] --> C
+
+    D[Dependency Service] --> B
+
+    style C fill:#f96,stroke:#333,stroke-width:4px

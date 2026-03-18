@@ -1,0 +1,245 @@
+{
+  "topics": {
+    "acid_vs_base": {
+      "status": "partial",
+      "updated_at_epoch": 1773786653
+    },
+    "api_gateway": {
+      "status": "partial",
+      "updated_at_epoch": 1773786753
+    },
+    "authentication": {
+      "status": "failed_exception",
+      "updated_at_epoch": 1773786769,
+      "error": "list indices must be integers or slices, not str"
+    },
+    "authorization": {
+      "status": "partial",
+      "updated_at_epoch": 1773786860
+    },
+    "autoscaling": {
+      "status": "partial",
+      "updated_at_epoch": 1773786945
+    },
+    "backpressure": {
+      "status": "partial",
+      "updated_at_epoch": 1773787032
+    },
+    "batch_vs_stream_processing": {
+      "status": "partial",
+      "updated_at_epoch": 1773787132
+    },
+    "cache_invalidation": {
+      "status": "partial",
+      "updated_at_epoch": 1773787254
+    },
+    "caching": {
+      "status": "partial",
+      "updated_at_epoch": 1773787432
+    },
+    "cap_theorem": {
+      "status": "partial",
+      "updated_at_epoch": 1773787542
+    },
+    "cdn": {
+      "status": "partial",
+      "updated_at_epoch": 1773787650
+    },
+    "chat_system_design": {
+      "status": "partial",
+      "updated_at_epoch": 1773787846
+    },
+    "circuit_breaker": {
+      "status": "partial",
+      "updated_at_epoch": 1773788148
+    },
+    "consensus_raftpaxos": {
+      "status": "partial",
+      "updated_at_epoch": 1773788384
+    },
+    "consistent_hashing": {
+      "status": "partial",
+      "updated_at_epoch": 1773788760
+    },
+    "data_lake_vs_data_warehouse": {
+      "status": "partial",
+      "updated_at_epoch": 1773789154
+    },
+    "data_partitioning": {
+      "status": "partial",
+      "updated_at_epoch": 1773789328
+    },
+    "database_indexing": {
+      "status": "partial",
+      "updated_at_epoch": 1773789509
+    },
+    "disaster_recovery": {
+      "status": "partial",
+      "updated_at_epoch": 1773789702
+    },
+    "distributed_locking": {
+      "status": "partial",
+      "updated_at_epoch": 1773789930
+    },
+    "dns": {
+      "status": "partial",
+      "updated_at_epoch": 1773790211
+    },
+    "etl_vs_elt": {
+      "status": "partial",
+      "updated_at_epoch": 1773790486
+    },
+    "event_driven_architecture": {
+      "status": "partial",
+      "updated_at_epoch": 1773790741
+    },
+    "fault_tolerance": {
+      "status": "partial",
+      "updated_at_epoch": 1773790937
+    },
+    "file_storage_systems": {
+      "status": "partial",
+      "updated_at_epoch": 1773791231
+    },
+    "high_availability": {
+      "status": "partial",
+      "updated_at_epoch": 1773791461
+    },
+    "hot_keys_and_skew": {
+      "status": "partial",
+      "updated_at_epoch": 1773791733
+    },
+    "http_vs_grpc": {
+      "status": "partial",
+      "updated_at_epoch": 1773791975
+    },
+    "idempotency": {
+      "status": "partial",
+      "updated_at_epoch": 1773792188
+    },
+    "leader_election": {
+      "status": "partial",
+      "updated_at_epoch": 1773792429
+    },
+    "load_balancing": {
+      "status": "partial",
+      "updated_at_epoch": 1773792709
+    },
+    "logging": {
+      "status": "partial",
+      "updated_at_epoch": 1773792857
+    },
+    "long_polling": {
+      "status": "partial",
+      "updated_at_epoch": 1773793136
+    },
+    "message_queues": {
+      "status": "partial",
+      "updated_at_epoch": 1773793321
+    },
+    "microservices": {
+      "status": "partial",
+      "updated_at_epoch": 1773793495
+    },
+    "monitoring_and_alerting": {
+      "status": "partial",
+      "updated_at_epoch": 1773793748
+    },
+    "monolith_vs_microservices": {
+      "status": "partial",
+      "updated_at_epoch": 1773794091
+    },
+    "multi_tenancy": {
+      "status": "partial",
+      "updated_at_epoch": 1773794304
+    },
+    "news_feed_design": {
+      "status": "partial",
+      "updated_at_epoch": 1773794494
+    },
+    "notification_systems": {
+      "status": "partial",
+      "updated_at_epoch": 1773794795
+    },
+    "object_storage": {
+      "status": "partial",
+      "updated_at_epoch": 1773794962
+    },
+    "observability": {
+      "status": "partial",
+      "updated_at_epoch": 1773795041
+    },
+    "pub_sub": {
+      "status": "partial",
+      "updated_at_epoch": 1773795143
+    },
+    "rate_limiting": {
+      "status": "partial",
+      "updated_at_epoch": 1773795238
+    },
+    "readwrite_patterns": {
+      "status": "partial",
+      "updated_at_epoch": 1773795359
+    },
+    "recommendation_systems": {
+      "status": "partial",
+      "updated_at_epoch": 1773795476
+    },
+    "replication": {
+      "status": "partial",
+      "updated_at_epoch": 1773795594
+    },
+    "retries_and_backoff": {
+      "status": "partial",
+      "updated_at_epoch": 1773795725
+    },
+    "reverse_proxy": {
+      "status": "partial",
+      "updated_at_epoch": 1773795843
+    },
+    "schema_migration": {
+      "status": "partial",
+      "updated_at_epoch": 1773795961
+    },
+    "search_systems": {
+      "status": "partial",
+      "updated_at_epoch": 1773796076
+    },
+    "service_discovery": {
+      "status": "partial",
+      "updated_at_epoch": 1773796196
+    },
+    "sharding": {
+      "status": "partial",
+      "updated_at_epoch": 1773796322
+    },
+    "sla_slo_sli": {
+      "status": "partial",
+      "updated_at_epoch": 1773796429
+    },
+    "sql_vs_nosql": {
+      "status": "partial",
+      "updated_at_epoch": 1773796557
+    },
+    "streaming_systems": {
+      "status": "partial",
+      "updated_at_epoch": 1773796678
+    },
+    "time_series_databases": {
+      "status": "partial",
+      "updated_at_epoch": 1773796805
+    },
+    "tracing": {
+      "status": "partial",
+      "updated_at_epoch": 1773796920
+    },
+    "url_shortener_design": {
+      "status": "partial",
+      "updated_at_epoch": 1773797040
+    },
+    "websockets": {
+      "status": "partial",
+      "updated_at_epoch": 1773797133
+    }
+  }
+}

@@ -1,0 +1,9 @@
+graph LR
+    A[User] --> B[Recommendation Engine]
+    B --> C[Content Database]
+    B --> D[User History]
+    C --> E[Relevant Content]
+    D --> F[User Preferences]
+    E --> G[Recommended Items]
+    F --> G
+    G --> H[User Interface]

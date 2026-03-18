@@ -1,0 +1,29 @@
+Topic Name:
+Monolith vs Microservices
+
+Animation Type:
+scenario_2
+
+Core Concept:
+Scenario focus: Scenario 2: A dependency outage impacts Monolith vs Microservices flow during peak traffic.
+
+Visual Components:
+- microservices control surface
+- monolith processing path
+- affects outcome channel
+
+Animation Flow:
+1. Show the scenario trigger condition for Monolith vs Microservices: Scenario 2: A dependency outage impacts Monolith vs Microservices flow during peak traffic.
+2. Animate how monolith processing path changes behavior under this condition.
+3. Visualize system reaction with explicit state change (before/after).
+4. End with the scenario-specific outcome and learning point for beginners.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- This scenario must be distinct from explanation and other scenarios for Monolith vs Microservices.
+- Do NOT reuse the same state transition sequence used in another scenario file.

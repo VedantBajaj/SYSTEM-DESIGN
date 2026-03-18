@@ -1,0 +1,6 @@
+graph LR
+    A[User] --> B[Authorization Service]
+    B --> C[Database]
+    B --> D[Cache]
+    C --> E[Users Table]
+    D --> F[Access Tokens]

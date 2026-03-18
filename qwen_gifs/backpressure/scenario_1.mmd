@@ -1,0 +1,6 @@
+graph LR
+    A[Staging Environment] --> B{Backpressure Design}
+    B -- Success --> C[8x Production Load]
+    C -- Failure --> D[Problem Identified]
+    D --> E[Migrate to Resilient Design]
+    E --> F[Monitor and Optimize]

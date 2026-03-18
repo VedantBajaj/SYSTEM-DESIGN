@@ -1,0 +1,29 @@
+Topic Name:
+DNS
+
+Animation Type:
+scenario_1
+
+Core Concept:
+Scenario focus: Scenario 1: DNS design works in staging but fails at 8x production load.
+
+Visual Components:
+- affects control surface
+- because processing path
+- behavior outcome channel
+
+Animation Flow:
+1. Show the scenario trigger condition for DNS: Scenario 1: DNS design works in staging but fails at 8x production load.
+2. Animate how because processing path changes behavior under this condition.
+3. Visualize system reaction with explicit state change (before/after).
+4. End with the scenario-specific outcome and learning point for beginners.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- This scenario must be distinct from explanation and other scenarios for DNS.
+- Do NOT reuse the same state transition sequence used in another scenario file.

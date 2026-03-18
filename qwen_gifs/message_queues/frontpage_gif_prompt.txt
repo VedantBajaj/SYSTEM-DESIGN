@@ -1,0 +1,29 @@
+Topic Name:
+Message Queues
+
+Animation Type:
+frontpage
+
+Core Concept:
+Message Queues is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- producers
+- durable queue
+- consumers / workers
+
+Animation Flow:
+1. Open with the topic title 'Message Queues' and a single-screen visual metaphor tied to message.
+2. Animate producers feeding into durable queue to establish the main idea quickly.
+3. Show one clear transformation that reflects: Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.
+4. End with a concise takeaway banner using keywords: message, queues, affects.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must show the defining mechanism of Message Queues (not a generic backend flow).
+- Do NOT use interchangeable diagrams that could fit unrelated topics.

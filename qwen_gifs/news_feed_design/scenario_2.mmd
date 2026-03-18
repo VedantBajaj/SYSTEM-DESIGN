@@ -1,0 +1,8 @@
+graph LR
+    A[User Request] --> B[News Feed Service]
+    B --> C[Database Query]
+    C --> D[Data Processing]
+    D --> E[Caching Layer]
+    E --> F[Frontend Rendering]
+    F --> G[Bottleneck: Slow Database Response]
+    G --> H[Scaling Solution: Add Read Replicas]

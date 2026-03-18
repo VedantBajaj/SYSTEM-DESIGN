@@ -1,0 +1,12 @@
+graph LR
+    A[User Request] --> B[Frontend]
+    B --> C[API Gateway]
+    C --> D{Service 1}
+    C --> E{Service 2}
+    D --> F[Database 1]
+    E --> G[Database 2]
+    F --> H[Tracing Service]
+    G --> I[Tracing Service]
+    H --> J[Tracing Storage]
+    I --> J
+    J --> K[User Response]

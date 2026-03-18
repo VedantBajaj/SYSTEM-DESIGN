@@ -1,0 +1,29 @@
+Topic Name:
+Consensus (Raft/Paxos)
+
+Animation Type:
+scenario_2
+
+Core Concept:
+Scenario focus: Scenario 2: A dependency outage impacts Consensus (Raft/Paxos) flow during peak traffic.
+
+Visual Components:
+- consensus control surface
+- paxos processing path
+- raft outcome channel
+
+Animation Flow:
+1. Show the scenario trigger condition for Consensus (Raft/Paxos): Scenario 2: A dependency outage impacts Consensus (Raft/Paxos) flow during peak traffic.
+2. Animate how paxos processing path changes behavior under this condition.
+3. Visualize system reaction with explicit state change (before/after).
+4. End with the scenario-specific outcome and learning point for beginners.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- This scenario must be distinct from explanation and other scenarios for Consensus (Raft/Paxos).
+- Do NOT reuse the same state transition sequence used in another scenario file.

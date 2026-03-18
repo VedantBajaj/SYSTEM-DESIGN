@@ -1,0 +1,9 @@
+graph LR
+    A[Logging Service] --> B[Primary Storage]
+    A --> C[Fallback Storage]
+    B --> D[Data Processing]
+    C --> D
+    E[Dependency] --> F[Failure]
+    F --> G[Failover to C]
+    H[Recovery Notification] --> I[User]
+    J[Logging Service Restart] --> K[Resume Normal Operation]

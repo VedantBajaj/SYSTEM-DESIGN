@@ -1,0 +1,8 @@
+graph LR
+    A[Pub Sub System] --> B[Topic]
+    B --> C[Subscriber 1]
+    B --> D[Subscriber 2]
+    C --> E[Database]
+    D --> F[External Service]
+    G[Dependency Outage] -->|Blocks| E
+    G -->|Blocks| F

@@ -1,0 +1,29 @@
+Topic Name:
+Fault Tolerance
+
+Animation Type:
+explanation
+
+Core Concept:
+Fault Tolerance is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- fault control surface
+- tolerance processing path
+- affects outcome channel
+
+Animation Flow:
+1. Start from input conditions and label all components for Fault Tolerance.
+2. Animate step-by-step interactions among fault control surface, tolerance processing path, and affects outcome channel.
+3. Highlight the core mechanism explicitly: Fault Tolerance is important because it directly affects system behavior under scale, failure, and real traffic variability.
+4. Conclude with expected output and why it helps in practice (Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.).
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must teach Fault Tolerance using exact mechanism terms: fault, tolerance, affects, because.
+- Do NOT collapse this into a generic pipeline that could fit another topic.

@@ -1,0 +1,7 @@
+graph LR
+    A[Observability Service] --> B[Dependency Service]
+    B -- Failure at peak traffic --> C[Failover Service]
+    C --> D[Recovery Mechanism]
+    D --> A
+    E[User] --> A
+    F[Alert System] --> A

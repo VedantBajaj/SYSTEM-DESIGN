@@ -1,0 +1,8 @@
+graph LR
+    A[Tracing Service] --> B[Dependency Service]
+    C[User Request] --> A
+    D[Failure in Dependency Service] --> E[Failover to Backup Service]
+    F[Backup Tracing Service] --> G[Recovery]
+    H[User Experience] --> C
+    I[Monitoring System] --> J[Alerts on Failure]
+    K[Acknowledgment of Recovery] --> I

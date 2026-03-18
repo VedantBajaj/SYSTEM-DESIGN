@@ -1,0 +1,7 @@
+graph LR
+    A[Application] --> B[Autoscaler]
+    B --> C[Database]
+    C --> D[Dependency Service]
+
+    style C fill:#f96,stroke:#333,stroke-width:4px
+    style D fill:#6f9,stroke:#333,stroke-width:4px

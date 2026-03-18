@@ -1,0 +1,29 @@
+Topic Name:
+Disaster Recovery
+
+Animation Type:
+frontpage
+
+Core Concept:
+Disaster Recovery is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- disaster control surface
+- recovery processing path
+- affects outcome channel
+
+Animation Flow:
+1. Open with the topic title 'Disaster Recovery' and a single-screen visual metaphor tied to disaster.
+2. Animate disaster control surface feeding into recovery processing path to establish the main idea quickly.
+3. Show one clear transformation that reflects: Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.
+4. End with a concise takeaway banner using keywords: disaster, recovery, affects.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must show the defining mechanism of Disaster Recovery (not a generic backend flow).
+- Do NOT use interchangeable diagrams that could fit unrelated topics.

@@ -1,0 +1,8 @@
+graph LR;
+    A[Data Partitioning] --> B[Staging Environment];
+    A --> C[Production Environment];
+    B --> D[Success];
+    C --> E{Failure};
+    E --> F[Failover to Staging];
+    F --> G[Recovery];
+    G --> H[Success];

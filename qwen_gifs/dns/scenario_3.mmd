@@ -1,0 +1,8 @@
+graph LR
+    A[Primary DNS Server] --> B[Client]
+    C[Fallback DNS Server] --> B
+    D[Dependency Service] --> E[B]
+    F[Failover Mechanism] --> G[C]
+    H[Recovery Process] --> I[D]
+    J[Monitoring System] --> K[A]
+    L[Alerts] --> M[K]

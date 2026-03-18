@@ -1,0 +1,6 @@
+flowchart LR
+    A[Staging Environment] --> B{CAP Theorem Design}
+    C[8x Production Load] --> D{System Failure}
+    B -- Works --> A
+    B -- Fails --> C
+    C --> D

@@ -1,0 +1,8 @@
+graph LR
+    A[Staging Environment] --> B[Tracing Service]
+    C[Production Environment] --> D[Tracing Service]
+    E[8x Load] --> D
+    F[Dependency Outage] --> B
+    G[Solution] --> B
+    H[Load Balancing] --> D
+    I[Failover Mechanism] --> B

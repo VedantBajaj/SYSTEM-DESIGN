@@ -1,0 +1,11 @@
+graph LR
+    A[SQL Database] -->|Request| B[Application Server]
+    B --> C[NoSQL Cache]
+    C --> D[User Interface]
+
+    E[Dependency Outage] -->|Impact| B
+    B --> F[Failover to Backup SQL]
+    F --> G[Recovery Time]
+
+    H[Backup SQL] --> I[Replication]
+    I --> J[Data Consistency]

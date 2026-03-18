@@ -1,0 +1,10 @@
+graph LR
+    A[ETL System] --> B[Data Ingestion]
+    B --> C[Transformation]
+    C --> D[Storage]
+    D --> E[Application]
+    
+    F[Dependency Outage] -->|Affects| B
+    G[Failover Mechanism] --> H[Alternative Data Source]
+    H --> I[Recovery]
+    I --> J[Resume Application]

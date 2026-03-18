@@ -1,0 +1,10 @@
+graph LR;
+    A[Leader Election Service] --> B[Database];
+    C[High Traffic] --> D{Load Balancer};
+    D --> E[Frontend Server 1];
+    D --> F[Frontend Server 2];
+    E --> G[User Request];
+    F --> G;
+    G --> H[Backend Server];
+    H --> I[Dependency Service];
+    I --> J[Response to User];

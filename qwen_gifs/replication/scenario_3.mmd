@@ -1,0 +1,7 @@
+graph LR
+    A[Replication Node 1] --> B[Replication Node 2]
+    C[Primary Database] --> D[Replica Database]
+    E[Client Request] --> C
+    F[Database Failure] --> D
+    G[Failover Mechanism] --> H[Switch to Replica]
+    I[Recovery] --> J[Sync with Primary]

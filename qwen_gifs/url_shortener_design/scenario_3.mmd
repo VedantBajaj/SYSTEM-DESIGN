@@ -1,0 +1,18 @@
+graph LR
+    A[User Request] --> B[URL Shortener Service]
+    B --> C[Database]
+    D[Dependency Service] --> B
+    C --> E[Short URL Cache]
+    B --> F[Response to User]
+
+    style B fill:#f96,stroke:#333,stroke-width:4px
+    style D fill:#f96,stroke:#333,stroke-width:4px
+    style C fill:#c2f0c2,stroke:#333,stroke-width:4px
+    style E fill:#c2f0c2,stroke:#333,stroke-width:4px
+    style F fill:#c2f0c2,stroke:#333,stroke-width:4px
+
+    subgraph Failure Path
+        B --> G[Dependency Service Unavailable]
+        G --> H[Fallback to Backup Service]
+        H --> I[Response to User with Backup URL]
+    end

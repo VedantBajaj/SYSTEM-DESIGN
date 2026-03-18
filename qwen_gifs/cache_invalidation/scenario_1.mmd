@@ -1,0 +1,7 @@
+flowchart LR
+    A[Cache] --> B[Database]
+    C[Staging Environment] --> D{Load Test}
+    E[Production Environment] --> F{High Traffic}
+    G[CACHE MISS] --> H[Fetch from Database]
+    I[Invalidation Logic] --> J[Update Cache]
+    K[Dependency Outage] --> L[Cache Invalidation Failure]

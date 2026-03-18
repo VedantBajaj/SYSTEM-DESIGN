@@ -1,0 +1,5 @@
+graph LR
+    A[Idempotency] --> B[Staging]
+    A --> C[Production]
+    C --> D[Dependency Outage]
+    A --> E[Migration Plan]

@@ -1,0 +1,9 @@
+graph LR;
+    A[Service Discovery] --> B[Register Service];
+    A --> C[Discover Services];
+    B --> D[Registry];
+    C --> D;
+    D --> E[Client];
+    E --> F[Service Instance];
+    F --> G[Request];
+    G --> H[Response];

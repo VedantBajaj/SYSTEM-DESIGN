@@ -1,0 +1,8 @@
+graph LR
+    A[Service Discovery] --> B[Staging Environment]
+    A --> C[Production Environment (8x Load)]
+    D[Registry] --> E[Service Instances]
+    F[Client] --> G[Discovery Request]
+    H[Registry Response] --> F
+    I[Outage] --> J[Registry Unavailable]
+    K[Fallback Mechanism] --> L[Alternate Service Instance]

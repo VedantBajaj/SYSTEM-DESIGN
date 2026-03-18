@@ -1,0 +1,8 @@
+flowchart LR
+    A[Time-Series Database] --> B[Staging Environment]
+    C[Production Load (8x)] --> D{Database Performance}
+    D -- Sufficient --> E[System Behaves Normally]
+    D -- Insufficient --> F[System Fails]
+    G[Investigate Failure] --> H[Identify Bottleneck]
+    I[Optimize Database] --> J[Staging Testing]
+    K[Deploy Changes] --> L[Monitor Production]

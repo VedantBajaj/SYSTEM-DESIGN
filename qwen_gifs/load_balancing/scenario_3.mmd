@@ -1,0 +1,26 @@
+graph LR
+    A[Load Balancer] --> B[Web Server 1]
+    A --> C[Web Server 2]
+    B --> D[Database]
+    C --> D
+    E[Dependency Service] --> B
+    E --> C
+    F[Failover Load Balancer] --> G[Web Server 3]
+    H[Recovery Mechanism]
+
+    style F fill:#f96,stroke:#333,stroke-width:4px
+    style H fill:#6f9,stroke:#333,stroke-width:4px
+
+    subgraph Production
+        A
+        B
+        C
+        D
+        E
+    end
+
+    subgraph Failover
+        F
+        G
+        H
+    end

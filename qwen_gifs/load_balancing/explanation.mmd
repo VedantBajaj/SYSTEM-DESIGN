@@ -1,0 +1,12 @@
+graph LR
+    A[Client] --> B{Load Balancer}
+    B --> C[Server 1]
+    B --> D[Server 2]
+    B --> E[Server 3]
+    C --> F[Response]
+    D --> F
+    E --> F
+    B --> G[Health Check]
+    G --> H[Server 1 OK?]
+    G --> I[Server 2 OK?]
+    G --> J[Server 3 OK?]

@@ -1,0 +1,29 @@
+Topic Name:
+Leader Election
+
+Animation Type:
+frontpage
+
+Core Concept:
+Leader Election is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- election control surface
+- leader processing path
+- affects outcome channel
+
+Animation Flow:
+1. Open with the topic title 'Leader Election' and a single-screen visual metaphor tied to election.
+2. Animate election control surface feeding into leader processing path to establish the main idea quickly.
+3. Show one clear transformation that reflects: Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.
+4. End with a concise takeaway banner using keywords: election, leader, affects.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must show the defining mechanism of Leader Election (not a generic backend flow).
+- Do NOT use interchangeable diagrams that could fit unrelated topics.

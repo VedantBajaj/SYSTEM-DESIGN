@@ -1,0 +1,8 @@
+graph LR
+    A[Client] --> B[Long Polling Server]
+    B --> C{Load}
+    C -- Low --> D[Success]
+    C -- High --> E[Timeout]
+    E --> F[Retry Logic]
+    F --> G[Reconnect]
+    G --> H[Success]

@@ -1,0 +1,11 @@
+graph LR
+    A[Object Storage] --> B[Primary Node]
+    B --> C[Secondary Node]
+    C --> D[Failover Mechanism]
+    D --> E[Recovery Process]
+    A --> F[Client Request]
+    F --> G[Response from Primary Node]
+    H[Failure of Primary Node] --> I[Switch to Secondary Node]
+    I --> J[Successful Response]
+    K[Dependency Outage] --> L[Fallback Storage]
+    L --> M[Alternative Data Retrieval]

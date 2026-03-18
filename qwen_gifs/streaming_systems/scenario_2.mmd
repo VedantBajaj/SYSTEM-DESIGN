@@ -1,0 +1,16 @@
+graph LR;
+    A[Streaming Service] --> B[User Requests];
+    B --> C[Load Balancer];
+    C --> D[Frontend Servers];
+    D --> E[Database];
+    E --> F[Backend Services];
+    F --> G[Caching Layer];
+    G --> H[Data Processing];
+    H --> I[Output Storage];
+
+    subgraph Bottleneck
+        E2[Database]
+    end
+
+    classDef bottleneck fill:#ffcccc,stroke:#8c1616; 
+    class E2 bottleneck;

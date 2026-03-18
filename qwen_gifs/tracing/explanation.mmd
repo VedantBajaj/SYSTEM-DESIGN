@@ -1,0 +1,8 @@
+graph LR;
+    A[Tracing Service] --> B[Request];
+    B --> C[Dependency];
+    C --> D[Response];
+    D --> E[Tracing Service];
+    E --> F[Trace Data Collection];
+    F --> G[Trace Data Storage];
+    G --> H[Trace Analysis];

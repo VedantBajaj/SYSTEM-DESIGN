@@ -1,0 +1,9 @@
+graph LR
+    A[Data] --> B{Shard}
+    B --> C[Shard 1]
+    B --> D[Shard 2]
+    C --> E[Database 1]
+    D --> F[Database 2]
+    E --> G[Query]
+    F --> G
+    G --> H[Result]

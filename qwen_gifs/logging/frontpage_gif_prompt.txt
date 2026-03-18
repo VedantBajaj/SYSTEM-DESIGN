@@ -1,0 +1,29 @@
+Topic Name:
+Logging
+
+Animation Type:
+frontpage
+
+Core Concept:
+Logging is important because it directly affects system behavior under scale, failure, and real traffic variability.
+
+Visual Components:
+- logging control surface
+- affects processing path
+- because outcome channel
+
+Animation Flow:
+1. Open with the topic title 'Logging' and a single-screen visual metaphor tied to logging.
+2. Animate logging control surface feeding into affects processing path to establish the main idea quickly.
+3. Show one clear transformation that reflects: Input: client/system request enters control path. Output: processed result after routing, coordination, and safeguards.
+4. End with a concise takeaway banner using keywords: logging, affects, because.
+
+Visual Style Notes:
+- educational
+- simple
+- clean
+- topic-specific
+
+Uniqueness Constraints:
+- Must show the defining mechanism of Logging (not a generic backend flow).
+- Do NOT use interchangeable diagrams that could fit unrelated topics.

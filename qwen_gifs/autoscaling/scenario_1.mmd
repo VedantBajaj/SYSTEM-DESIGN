@@ -1,0 +1,5 @@
+graph LR
+    A[Staging Environment] --> B{Autoscaling Design}
+    C[Production Load x8] --> D{Autoscaling Failure}
+    E[Staging Environment] --> F[Autoscaling Success]
+    G[Dependency Outage] --> H{Autoscaling Impact}

@@ -1,0 +1,5 @@
+graph LR;
+    PubSub[Pub Sub] -->|Publish| TopicA[Topic A];
+    PubSub -->|Publish| TopicB[Topic B];
+    Subscriber1[Subscriber 1] -->|Subscribe| TopicA;
+    Subscriber2[Subscriber 2] -->|Subscribe| TopicB;

@@ -1,0 +1,24 @@
+graph LR
+    A[ETL] --> B[Extract]
+    B --> C[Transform]
+    C --> D[Load]
+    
+    E[ELT] --> F[Extract]
+    F --> G[Load]
+    G --> H[Transform]
+    
+    subgraph Scenario 1
+        I[8x Production Load] -->|Fails| J[ETL]
+        K[8x Production Load] --> L[ELT]
+    end
+    
+    subgraph Scenario 2
+        M[Dependency Outage] --> N[ETL]
+        O[Dependency Outage] --> P[ELT]
+    end
+    
+    subgraph Scenario 3
+        Q[Migrate from ETL to ELT] --> R[Extract]
+        R --> S[Load]
+        S --> T[Transform]
+    end

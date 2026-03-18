@@ -1,0 +1,7 @@
+graph LR
+    A[Origin Server] --> B[Primary CDN]
+    A --> C[Fallback CDN]
+    B --> D[User]
+    C --> D
+    B -- Failure -> E[Failover to Fallback CDN]
+    E --> D

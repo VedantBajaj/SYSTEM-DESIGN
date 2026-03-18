@@ -1,0 +1,10 @@
+graph LR
+    A[User Request] --> B[Web Server]
+    B --> C[Service A]
+    B --> D[Service B]
+    C --> E[Database A]
+    D --> F[Database B]
+    E --> G[Bottleneck]
+    F --> H[Bottleneck]
+    G --> I[Slow Response]
+    H --> J[Slow Response]

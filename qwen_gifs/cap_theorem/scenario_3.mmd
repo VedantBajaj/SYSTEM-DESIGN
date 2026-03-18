@@ -1,0 +1,15 @@
+graph LR
+    A[Application] --> B[Database]
+    C[Dependency Service] --> B
+
+    subgraph Failure Path
+        D[Dependency Service outage] -->|Failure| E[Application fails to respond]
+    end
+
+    subgraph Recovery Mechanism
+        F[Failover Database] --> G[Switch to failover database]
+        H[Fallback API] --> I[Use fallback API in case of failure]
+    end
+
+    A -->|Recovery| G
+    A -->|Fallback| I

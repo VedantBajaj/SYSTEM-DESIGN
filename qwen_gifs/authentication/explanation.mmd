@@ -1,0 +1,19 @@
+flowchart LR
+    User --> AuthenticationRequest
+    AuthenticationRequest --> AuthServer
+    AuthServer -->|Validation| Database
+    Database -->|Result| AuthServer
+    AuthServer -->|Response| User
+
+    subgraph LoadBalancer
+        LB --> AuthServer1
+        LB --> AuthServer2
+    end
+
+    subgraph Monitoring
+        Monitor --> AuthServer
+    end
+
+    subgraph Cache
+        Cache --> AuthServer
+    end

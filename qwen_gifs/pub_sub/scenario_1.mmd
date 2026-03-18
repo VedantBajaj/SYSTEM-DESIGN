@@ -1,0 +1,9 @@
+graph LR
+    A[Publisher] --> B[Topic]
+    C[Subscriber 1] --> B
+    D[Subscriber 2] --> B
+    E[Load Balancer] --> B
+    F[Pub Sub Service] --> B
+    G[Staging Environment] --> F
+    H[Production Environment] --> F
+    I[Outage] --> F

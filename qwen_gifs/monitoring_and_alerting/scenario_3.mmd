@@ -1,0 +1,15 @@
+graph LR
+    A[Monitoring & Alerting] --> B[Primary Service]
+    C[Secondary Service] --> D[Backup Service]
+    E[Dependency] --> F[Alert System]
+
+    B --> G[Normal Traffic]
+    C --> H[Failover Traffic]
+
+    F --> I[Normal Alerts]
+    J[Failure] --> K[Alert Failure]
+    K --> L[Trigger Failover]
+    L --> M[Switch to Backup Service]
+    M --> N[Recovery Traffic]
+    N --> O[Resume Normal Operations]
+    P[Recovery Alert] --> Q[Normal Alert System]

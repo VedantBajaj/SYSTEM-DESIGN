@@ -1,0 +1,7 @@
+graph LR
+    A[Staging Environment] -->|Works well| B[Recommendation System]
+    C[Production Environment] -->|Fails at 8x load| D[Recommendation System]
+    E[Load Balancer] --> F
+    G[Database] --> F
+    H[Cache] --> F
+    I[Scaling Solution] --> F

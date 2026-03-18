@@ -1,0 +1,24 @@
+graph LR
+    A[Leader Election Service] --> B[Primary Node]
+    A --> C[Secondary Node 1]
+    A --> D[Secondary Node 2]
+
+    B --> E{Is Primary Healthy?}
+    E -- Yes --> F[Continue as Primary]
+    E -- No --> G[Failover to Secondary Node 1]
+    G --> H[Take Over as Primary]
+
+    B --> I{Is Primary Healthy?}
+    I -- Yes --> J[Continue as Primary]
+    I -- No --> K[Failover to Secondary Node 2]
+    K --> L[Take Over as Primary]
+
+    C --> M{Is Primary Healthy?}
+    M -- Yes --> N[Continue as Primary]
+    M -- No --> O[Failover to Secondary Node 1]
+    O --> P[Take Over as Primary]
+
+    D --> Q{Is Primary Healthy?}
+    Q -- Yes --> R[Continue as Primary]
+    Q -- No --> S[Failover to Secondary Node 2]
+    S --> T[Take Over as Primary]

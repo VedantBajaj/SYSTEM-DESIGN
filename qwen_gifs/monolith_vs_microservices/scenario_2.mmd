@@ -1,0 +1,6 @@
+graph LR
+    A[Monolith] --> B[Database]
+    C[User Request] --> A
+    D[High Load] --> C
+    E[Bottleneck] --> B
+    F[Scale Out] --> B

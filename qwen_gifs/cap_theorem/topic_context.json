@@ -1,0 +1,10 @@
+{
+  "id": "consistency-cap",
+  "title": "CAP Theorem",
+  "context": "CAP Theorem is important because it directly affects system behavior under scale, failure, and real traffic variability.",
+  "scenario_questions": [
+    "Scenario 1: CAP Theorem design works in staging but fails at 8x production load.",
+    "Scenario 2: A dependency outage impacts CAP Theorem flow during peak traffic.",
+    "Scenario 3: Interviewer asks for a migration plan around CAP Theorem."
+  ]
+}

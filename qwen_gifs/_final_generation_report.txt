@@ -1,0 +1,85 @@
+PROCESS COMPLETED
+
+Total topics found in JSON: 60
+Valid topics processed: 60
+Folders created: 60
+context.txt files created: 60
+
+Front page GIF prompts created: 60
+Explanation GIF prompts created: 60
+Scenario 1 GIF prompts created: 60
+Scenario 2 GIF prompts created: 60
+Scenario 3 GIF prompts created: 60
+
+Front page GIFs generated: 0
+Explanation GIFs generated: 0
+Scenario 1 GIFs generated: 0
+Scenario 2 GIFs generated: 0
+Scenario 3 GIFs generated: 0
+
+Failed topics: 60
+
+Failed topic details:
+- load_balancing: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- caching: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- database_indexing: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- replication: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- api_gateway: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- message_queues: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- pub_sub: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- rate_limiting: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- sharding: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- cap_theorem: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- cdn: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- observability: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- authentication: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- microservices: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- consistent_hashing: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- acid_vs_base: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- sql_vs_nosql: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- event_driven_architecture: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- service_discovery: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- circuit_breaker: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- retries_and_backoff: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- idempotency: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- distributed_locking: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- leader_election: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- consensus_raftpaxos: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- fault_tolerance: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- high_availability: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- disaster_recovery: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- reverse_proxy: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- dns: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- http_vs_grpc: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- websockets: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- long_polling: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- streaming_systems: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- batch_vs_stream_processing: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- data_lake_vs_data_warehouse: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- etl_vs_elt: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- data_partitioning: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- time_series_databases: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- search_systems: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- recommendation_systems: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- notification_systems: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- chat_system_design: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- url_shortener_design: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- news_feed_design: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- file_storage_systems: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- object_storage: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- authorization: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- monitoring_and_alerting: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- logging: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- tracing: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- sla_slo_sli: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- autoscaling: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- backpressure: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- hot_keys_and_skew: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- multi_tenancy: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- schema_migration: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- cache_invalidation: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- readwrite_patterns: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+- monolith_vs_microservices: frontpage.gif: generation failed; explanation.gif: generation failed; scenario_1.gif: generation failed; scenario_2.gif: generation failed; scenario_3.gif: generation failed
+
+OUTPUT LOCATION:
+qwen_gifs/

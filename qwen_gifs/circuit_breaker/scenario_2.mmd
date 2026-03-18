@@ -1,0 +1,8 @@
+graph LR
+    A[User Request] --> B[Circuit Breaker]
+    B --> C[Service 1]
+    B --> D[Service 2]
+    C --> E[Database]
+    D --> F[External API]
+
+    style E fill:#f96,stroke:#333,stroke-width:4px

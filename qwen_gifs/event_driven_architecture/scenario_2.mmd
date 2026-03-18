@@ -1,0 +1,16 @@
+graph LR
+    A[Event Producer] --> B[Message Queue]
+    B --> C[Consumer Service 1]
+    B --> D[Consumer Service 2]
+    C --> E[Database]
+    D --> F[External API]
+    E --> G[Cache]
+    F --> H[Alert System]
+
+    subgraph Bottleneck
+        C
+        D
+    end
+
+    style C fill:#ffcccc
+    style D fill:#ffcccc

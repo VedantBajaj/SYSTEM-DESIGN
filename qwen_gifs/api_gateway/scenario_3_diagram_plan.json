@@ -1,0 +1,134 @@
+{
+  "topic": "API Gateway",
+  "animation_type": "scenario_3",
+  "title": "Migration Plan Around API Gateway",
+  "subtitle": "A step-by-step guide to migrating an existing API Gateway setup.",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "Old API Gateway",
+      "type": "gateway",
+      "x": 0.2,
+      "y": 0.4
+    },
+    {
+      "id": "n2",
+      "label": "New API Gateway",
+      "type": "gateway",
+      "x": 0.6,
+      "y": 0.4
+    },
+    {
+      "id": "n3",
+      "label": "Client",
+      "type": "client",
+      "x": 0.12,
+      "y": 0.85
+    },
+    {
+      "id": "n4",
+      "label": "Backend Services",
+      "type": "service",
+      "x": 0.32,
+      "y": 0.85
+    },
+    {
+      "id": "n5",
+      "label": "Database",
+      "type": "database",
+      "x": 0.72,
+      "y": 0.85
+    }
+  ],
+  "edges": [
+    {
+      "from": "n3",
+      "to": "n1",
+      "label": "request"
+    },
+    {
+      "from": "n1",
+      "to": "n4",
+      "label": "request"
+    },
+    {
+      "from": "n4",
+      "to": "n5",
+      "label": "data access"
+    }
+  ],
+  "frames": [
+    {
+      "caption": "Current Setup: Client -> Old API Gateway -> Backend Services -> Database",
+      "active_nodes": [
+        "n3",
+        "n1",
+        "n4",
+        "n5"
+      ],
+      "active_edges": [
+        "n3->n1",
+        "n1->n4",
+        "n4->n5"
+      ]
+    },
+    {
+      "caption": "Step 1: Deploy New API Gateway",
+      "active_nodes": [
+        "n3",
+        "n2",
+        "n4",
+        "n5"
+      ],
+      "active_edges": [
+        "n3->n2",
+        "n2->n4",
+        "n4->n5"
+      ]
+    },
+    {
+      "caption": "Step 2: Redirect Traffic to New API Gateway",
+      "active_nodes": [
+        "n3",
+        "n1",
+        "n2",
+        "n4",
+        "n5"
+      ],
+      "active_edges": [
+        "n3->n2",
+        "n2->n4",
+        "n4->n5"
+      ]
+    },
+    {
+      "caption": "Step 3: Verify New API Gateway",
+      "active_nodes": [
+        "n3",
+        "n1",
+        "n2",
+        "n4",
+        "n5"
+      ],
+      "active_edges": [
+        "n3->n2",
+        "n2->n4",
+        "n4->n5"
+      ]
+    },
+    {
+      "caption": "Step 4: Decommission Old API Gateway",
+      "active_nodes": [
+        "n3",
+        "n2",
+        "n4",
+        "n5"
+      ],
+      "active_edges": [
+        "n3->n2",
+        "n2->n4",
+        "n4->n5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+graph LR
+    A[Staging Environment] -->|Works well with 8x production load| B[CDN Service]
+    C[Production Environment] -->|Fails at 8x production load| D[CDN Service]
+    E[Investigate Failure] --> F[Analyze Logs]
+    G[Optimize CDN Configuration] --> H[Retry in Production]
